@@ -1,15 +1,15 @@
 {
   "categories": {
     "dialogue": 112973,
-    "examine": 11702,
+    "examine": 11813,
     "interface": 7754,
-    "item": 14485,
-    "menu": 1718,
-    "npc": 8683,
-    "object": 9279,
+    "item": 14703,
+    "menu": 1735,
+    "npc": 8779,
+    "object": 9334,
     "prayer": 29,
     "prayer_description": 29,
-    "quest": 213,
+    "quest": 221,
     "skill": 23
   },
   "existing_unique_by_category": {
@@ -21,17 +21,17 @@
   },
   "new_by_category": {
     "dialogue": 62480,
-    "examine": 11702,
+    "examine": 11813,
     "interface": 7754,
-    "item": 6338,
-    "menu": 1663,
-    "npc": 4872,
-    "object": 5286,
+    "item": 6556,
+    "menu": 1680,
+    "npc": 4968,
+    "object": 5341,
     "prayer": 29,
     "prayer_description": 29,
-    "quest": 213,
+    "quest": 221,
     "skill": 23
   },
-  "total_category_text_pairs": 166888,
-  "unique_texts_across_categories": 160809
+  "total_category_text_pairs": 167393,
+  "unique_texts_across_categories": 161293
 }

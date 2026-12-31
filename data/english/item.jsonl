@@ -329,6 +329,7 @@
 {"sources": ["cache-items", "items"], "text": "Adamant shield (h4)"}
 {"sources": ["cache-items", "items"], "text": "Adamant shield (h5)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Adamant shield h"}
+{"sources": ["cache-items"], "text": "Adamant shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Adamant spear"}
 {"sources": ["cache-items", "items"], "text": "Adamant spear(kp)"}
 {"sources": ["cache-items", "items"], "text": "Adamant spear(p)"}
@@ -338,7 +339,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Adamant spearp"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Adamant sq shield"}
 {"sources": ["cache-items", "items"], "text": "Adamant staff of collection"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Adamant sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Adamant sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Adamant thrownaxe"}
 {"sources": ["cache-items", "items"], "text": "Adamant trimmed set (lg)"}
 {"sources": ["cache-items", "items"], "text": "Adamant trimmed set (sk)"}
@@ -477,6 +478,9 @@
 {"sources": ["cache-items", "items"], "text": "Aldarium"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ale of the gods"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ale yeast"}
+{"sources": ["cache-items"], "text": "All Potions Are Gazpacho Vol. 2: The Cabbage Years"}
+{"sources": ["cache-items"], "text": "Alliance log"}
+{"sources": ["cache-items"], "text": "Alliance's message"}
 {"sources": ["cache-items"], "text": "Aluft Aloft box"}
 {"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Aluft aloft box"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ambrosia"}
@@ -558,6 +562,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Amulet of power t"}
 {"sources": ["cache-items", "items"], "text": "Amulet of rancour"}
 {"sources": ["cache-items", "items"], "text": "Amulet of rancour (s)"}
+{"sources": ["cache-items"], "text": "Amulet of sight"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Amulet of strength"}
 {"sources": ["cache-items", "items"], "text": "Amulet of the Damned"}
 {"sources": ["cache-items", "items"], "text": "Amulet of the Damned (full)"}
@@ -707,6 +712,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Angler waders"}
 {"sources": ["cache-items", "items"], "text": "Angler's paint"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Anglerfish"}
+{"sources": ["cache-items"], "text": "Angry giant rat bone"}
+{"sources": ["cache-items"], "text": "Angry giant rat bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Anguish ornament kit"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Anim offhand"}
 {"sources": ["cache-items", "items"], "text": "Anima portal"}
@@ -716,6 +723,8 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Animals bones"}
 {"sources": ["cache-items", "items"], "text": "Animals' bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Animate rock scroll"}
+{"sources": ["cache-items"], "text": "Ankou bone"}
+{"sources": ["cache-items"], "text": "Ankou bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ankou gloves"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ankou mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ankou socks"}
@@ -885,9 +894,14 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Archery target"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Archery ticket"}
 {"sources": ["cache-items", "items"], "text": "Archibald"}
+{"sources": ["cache-items"], "text": "Archie"}
+{"sources": ["cache-items"], "text": "Archive key"}
+{"sources": ["cache-items"], "text": "Archivist's folio"}
+{"sources": ["cache-items"], "text": "Archivist's folio (inert)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Arclight"}
 {"sources": ["cache-items", "items"], "text": "Arclight (inactive)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Arctic pine logs"}
+{"sources": ["cache-items"], "text": "Arctic pine stake"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Arctic pyre logs"}
 {"sources": ["cache-items", "items"], "text": "Ardeaglais teleport"}
 {"sources": ["cache-items", "items"], "text": "Ardent ocean"}
@@ -983,12 +997,17 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Armour stand"}
 {"sources": ["cache-items", "items"], "text": "Armoured kraken ink sac"}
 {"sources": ["cache-items", "items"], "text": "Armoured kraken tentacle"}
+{"sources": ["cache-items"], "text": "Armoured zombie bone"}
+{"sources": ["cache-items"], "text": "Armoured zombie bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Arms"}
 {"sources": ["cache-items", "items"], "text": "Arrav's axe"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Arrow shaft"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Arrowheads"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Artefact"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Arthur portrait"}
+{"sources": ["cache-items"], "text": "Ascension bolts"}
+{"sources": ["cache-items"], "text": "Ascension crossbows"}
+{"sources": ["cache-items"], "text": "Ascension shards"}
 {"sources": ["cache-items", "items"], "text": "Asgarnia echo orb"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Asgarnian ale"}
 {"sources": ["cache-items", "items"], "text": "Asgarnian ale(1)"}
@@ -1022,6 +1041,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Astral tiara"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Astronomical chart"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Astronomy book"}
+{"sources": ["cache-items"], "text": "Asylum key"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Asyn remains"}
 {"sources": ["cache-items", "items"], "text": "Atlatl dart"}
 {"sources": ["cache-items", "items"], "text": "Atlatl dart shaft"}
@@ -1086,6 +1106,8 @@
 {"sources": ["cache-items", "items"], "text": "Avernic treads (pr)"}
 {"sources": ["cache-items", "items"], "text": "Avernic treads (pr)(et)"}
 {"sources": ["cache-items", "items"], "text": "Avernic treads (pr)(pe)"}
+{"sources": ["cache-items"], "text": "Aviansie wing"}
+{"sources": ["cache-items"], "text": "Aviansie wing in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Awakener's orb"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Awful anthem"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Axe handle"}
@@ -1109,6 +1131,7 @@
 {"sources": ["cache-items", "items"], "text": "Baby Mole-rat"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Baby chinchompa"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Baby dragon bone"}
+{"sources": ["cache-items"], "text": "Baby dragon bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Baby dragon bonemeal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Baby impling jar"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Baby mole"}
@@ -1301,6 +1324,7 @@
 {"sources": ["cache-items", "items"], "text": "Basic shadow torch schematic"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Basilisk"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Basilisk bone"}
+{"sources": ["cache-items"], "text": "Basilisk bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Basilisk head"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Basilisk jaw"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Basilisk knight"}
@@ -1316,6 +1340,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bat bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bat shish"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bat wing"}
+{"sources": ["cache-items"], "text": "Bat wing in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Batta tin"}
 {"sources": ["cache-items"], "text": "Battered barrel"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Battered book"}
@@ -1330,6 +1355,7 @@
 {"sources": ["cache-items", "items"], "text": "Battlemage potion(4)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Battlestaff"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bauble box"}
+{"sources": ["cache-items"], "text": "Bea's supplies"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Beach boxing gloves"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Beacon ring"}
 {"sources": ["cache-items", "items"], "text": "Beads of the Dead"}
@@ -1339,6 +1365,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bear feet"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bear fur"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bear ribs"}
+{"sources": ["cache-items"], "text": "Bear ribs in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bearded gorilla bonemeal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bearded gorilla bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bearded gorilla greegree"}
@@ -1349,6 +1376,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bedabin key"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bedroom"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bedsheet"}
+{"sources": ["cache-items"], "text": "Bee box"}
+{"sources": ["cache-items"], "text": "Bee hunter's hat"}
 {"sources": ["cache-items", "items"], "text": "Bee on a stick"}
 {"sources": ["cache-items", "items"], "text": "Beef"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Beef fillet"}
@@ -1421,6 +1450,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Big bucket of frozen camel milk"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Big fishing net"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Big frog leg"}
+{"sources": ["cache-items"], "text": "Big frog leg in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Big harpoonfish"}
 {"sources": ["cache-items", "items"], "text": "Big pearl"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Big pirate hat"}
@@ -1431,6 +1461,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Binding book"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Binding fluid"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Binding necklace"}
+{"sources": ["cache-items"], "text": "Binding stake"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bird book"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bird feed"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bird house"}
@@ -1514,6 +1545,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black dye"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black elegant legs"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black elegant shirt"}
+{"sources": ["cache-items"], "text": "Black feather"}
 {"sources": ["cache-items", "items"], "text": "Black felling axe"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black flowers"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black full helm"}
@@ -1537,6 +1569,7 @@
 {"sources": ["cache-items", "items"], "text": "Black helm (h4)"}
 {"sources": ["cache-items", "items"], "text": "Black helm (h5)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black helm h"}
+{"sources": ["cache-items"], "text": "Black honey buzzard"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black hween mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black key black"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black key brown"}
@@ -1627,6 +1660,7 @@
 {"sources": ["cache-items", "items"], "text": "Black shield (h4)"}
 {"sources": ["cache-items", "items"], "text": "Black shield (h5)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black shield h"}
+{"sources": ["cache-items"], "text": "Black shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black skirt"}
 {"sources": ["cache-items", "items"], "text": "Black skirt (g)"}
 {"sources": ["cache-items", "items"], "text": "Black skirt (t)"}
@@ -1645,7 +1679,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black spiky vambraces"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black sq shield"}
 {"sources": ["cache-items", "items"], "text": "Black staff of collection"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black tourmaline core"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black toy horsey"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Black tricorn hat"}
@@ -1706,6 +1740,7 @@
 {"sources": ["cache-items", "items"], "text": "Blessed bone shards"}
 {"sources": ["cache-items", "items"], "text": "Blessed bone statuette"}
 {"sources": ["cache-items", "items"], "text": "Blessed bones"}
+{"sources": ["cache-items"], "text": "Blessed compost"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blessed crystal scarab"}
 {"sources": ["cache-items", "items"], "text": "Blessed crystal scarab (1)"}
 {"sources": ["cache-items", "items"], "text": "Blessed crystal scarab (2)"}
@@ -1828,6 +1863,7 @@
 {"sources": ["cache-items", "items"], "text": "Blue butterfly wing"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue candy"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue cape"}
+{"sources": ["cache-items"], "text": "Blue christmas present"}
 {"sources": ["cache-items", "items"], "text": "Blue circle"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue cog"}
 {"sources": ["cache-items", "items"], "text": "Blue crab"}
@@ -1851,6 +1887,8 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue dhide chaps t"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue dhide shield"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue dhide vambraces"}
+{"sources": ["cache-items"], "text": "Blue dragon bone"}
+{"sources": ["cache-items"], "text": "Blue dragon bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue dragon leather"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue dragon mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blue dragon scale"}
@@ -1937,6 +1975,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blurite limbs"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blurite ore"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Blurite sword"}
+{"sources": ["cache-items"], "text": "Boar bone"}
+{"sources": ["cache-items"], "text": "Boar bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Board game piece"}
 {"sources": ["cache-items", "items"], "text": "Boat bottle (empty)"}
 {"sources": ["cache-items", "items"], "text": "Boat bottle (full)"}
@@ -1988,7 +2028,7 @@
 {"sources": ["cache-items", "items"], "text": "Bone dagger (p++)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bone dagger p"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bone fragments"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bone in vinegar"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bone key"}
 {"sources": ["cache-items", "items"], "text": "Bone mace"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bone seeds"}
@@ -2215,6 +2255,7 @@
 {"sources": ["cache-items", "items"], "text": "Brassica halo (l)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Brassica halo broken"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Brassica halo l"}
+{"sources": ["cache-items"], "text": "Brassican sentience potion"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bravery potion"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Brawk fish"}
 {"sources": ["cache-items", "items"], "text": "Brawk fish (3)"}
@@ -2407,6 +2448,7 @@
 {"sources": ["cache-items", "items"], "text": "Bronze set (sk)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bronze set lg"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bronze set sk"}
+{"sources": ["cache-items"], "text": "Bronze shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bronze spear"}
 {"sources": ["cache-items", "items"], "text": "Bronze spear(kp)"}
 {"sources": ["cache-items", "items"], "text": "Bronze spear(p)"}
@@ -2417,7 +2459,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bronze speedrun trophy"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bronze sq shield"}
 {"sources": ["cache-items", "items"], "text": "Bronze staff of collection"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bronze sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bronze sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Bronze thrownaxe"}
 {"sources": ["cache-items", "items"], "text": "Bronze trimmed set (lg)"}
 {"sources": ["cache-items", "items"], "text": "Bronze trimmed set (sk)"}
@@ -2439,6 +2481,7 @@
 {"sources": ["cache-items", "items"], "text": "Broodoo shield (9)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Brown apron"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Brown candy"}
+{"sources": ["cache-items"], "text": "Brown feather"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Brown headband"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Brown naval shirt"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Brown navy slacks"}
@@ -2602,7 +2645,7 @@
 {"sources": ["cache-items", "items"], "text": "Butler's uniform"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Butterfly"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Butterfly jar"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Butterfly net"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Butterfly net"}
 {"sources": ["cache-items", "items"], "text": "Butterfly ray fin"}
 {"sources": ["cache-items", "items"], "text": "Butterfly ray skin"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Buttons"}
@@ -2613,6 +2656,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cabbage round shield"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cabbage rune"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cabbage seed"}
+{"sources": ["cache-items"], "text": "Cabbage water"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cabbages"}
 {"sources": ["cache-items", "items"], "text": "Cabbages(1)"}
 {"sources": ["cache-items", "items"], "text": "Cabbages(10)"}
@@ -2728,6 +2772,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Capt arnavs chest"}
 {"sources": ["cache-items", "items"], "text": "Capt' arnav's chest"}
 {"sources": ["cache-items", "items"], "text": "Captain's log"}
+{"sources": ["cache-items"], "text": "Captain's log (e)"}
 {"sources": ["cache-items", "items"], "text": "Captured wind mote"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Carat sword"}
 {"sources": ["cache-items", "items"], "text": "Cargo crate"}
@@ -2796,6 +2841,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cat ears"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cat mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cat training medal"}
+{"sources": ["cache-items"], "text": "Catablepon ribs"}
+{"sources": ["cache-items"], "text": "Catablepon ribs in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Catalytic guardian stone"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Catalytic rune pack"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Catalytic talisman"}
@@ -2812,8 +2859,11 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cave eel"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cave goblin"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cave goblin skull"}
+{"sources": ["cache-items"], "text": "Cave goblin skull in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cave goblin wire"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cave horror"}
+{"sources": ["cache-items"], "text": "Cave horror bone"}
+{"sources": ["cache-items"], "text": "Cave horror bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cave kraken"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cave nightshade"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cave worms"}
@@ -2910,6 +2960,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Chicken feet"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Chicken head"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Chicken legs"}
+{"sources": ["cache-items"], "text": "Chicken wing"}
+{"sources": ["cache-items"], "text": "Chicken wing in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Chicken wings"}
 {"sources": ["cache-items"], "text": "Chihuahua"}
 {"sources": ["cache-items"], "text": "Chihuahua puppy"}
@@ -2949,6 +3001,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Christmas jumper"}
 {"sources": ["cache-items", "items"], "text": "Chromium ingot"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Chronicle"}
+{"sources": ["cache-items"], "text": "Chubbles"}
 {"sources": ["cache-items", "items"], "text": "Chuck up's 'stew'"}
 {"sources": ["cache-items", "items"], "text": "Chugging barrel"}
 {"sources": ["cache-items", "items"], "text": "Chugging barrel (disassembled)"}
@@ -3096,10 +3149,13 @@
 {"sources": ["cache-items"], "text": "Coins and platinum"}
 {"sources": ["cache-items", "items"], "text": "Cold bluish-white potion"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cold key"}
+{"sources": ["cache-items"], "text": "Cole"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Collection bag"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Collection log"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Collector horn"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Collector icon"}
+{"sources": ["cache-items"], "text": "Colonel radick's bone"}
+{"sources": ["cache-items"], "text": "Colonel radick's bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Colossal blade"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Colossal pouch"}
 {"sources": ["cache-items", "items"], "text": "Colossal wyrm teleport scroll"}
@@ -3144,6 +3200,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Commorb"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Commorb v"}
 {"sources": ["cache-items", "items"], "text": "Commorb v2"}
+{"sources": ["cache-items"], "text": "Communication cabbage"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Community pumpkin"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Comp ogre bow"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Compass"}
@@ -3158,6 +3215,7 @@
 {"sources": ["cache-items", "items"], "text": "Compost potion(4)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Conch shell"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Condensed gold"}
+{"sources": ["cache-items"], "text": "Condition notes"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Conductor"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Conductor mould"}
 {"sources": ["cache-items", "items"], "text": "Confession"}
@@ -3330,6 +3388,8 @@
 {"sources": ["cache-items", "items"], "text": "Cotton trawling net"}
 {"sources": ["cache-items", "items"], "text": "Cotton yarn"}
 {"sources": ["cache-items", "items"], "text": "Courier reward bag"}
+{"sources": ["cache-items"], "text": "Cow bone"}
+{"sources": ["cache-items"], "text": "Cow bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cow gloves"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cow mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cow shoes"}
@@ -3503,6 +3563,8 @@
 {"sources": ["cache-items", "items"], "text": "Craw's bow"}
 {"sources": ["cache-items", "items"], "text": "Craw's bow (u)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Crawling hand"}
+{"sources": ["cache-items"], "text": "Crawling hand bone"}
+{"sources": ["cache-items"], "text": "Crawling hand bone in vinegar"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Craws bow"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Craws bow u"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Crazed scribbles"}
@@ -3526,6 +3588,8 @@
 {"sources": ["cache-items", "items"], "text": "Crimson fibre"}
 {"sources": ["cache-items", "items"], "text": "Crimson kisten"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Crimson swift"}
+{"sources": ["cache-items"], "text": "Crocodile bone"}
+{"sources": ["cache-items"], "text": "Crocodile bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Crocodile emblem"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Crondis capture"}
 {"sources": ["cache-items", "items"], "text": "Crondis' capture"}
@@ -3789,6 +3853,8 @@
 {"sources": ["cache-items", "items"], "text": "Cw armour 2"}
 {"sources": ["cache-items", "items"], "text": "Cw armour 3"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cyan crystal"}
+{"sources": ["cache-items"], "text": "Cyclops bone"}
+{"sources": ["cache-items"], "text": "Cyclops bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cyclops head"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Cylinder"}
 {"sources": ["cache-items", "items"], "text": "Cyrisus's chest"}
@@ -3803,6 +3869,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dagannoth bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dagannoth hide"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dagannoth ribs"}
+{"sources": ["cache-items"], "text": "Dagannoth ribs in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Dagannoth-king bonemeal"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dagannothking bonemeal"}
 {"sources": ["cache-items", "items"], "text": "Dagon'hai hat"}
@@ -4047,6 +4114,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Desert legs"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Desert lizard"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Desert lizard bone"}
+{"sources": ["cache-items"], "text": "Desert lizard bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Desert painting"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Desert robe"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Desert robes"}
@@ -4056,6 +4124,7 @@
 {"sources": ["cache-items", "items"], "text": "Detonator"}
 {"sources": ["cache-items", "items"], "text": "Devil's element"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Devout boots"}
+{"sources": ["cache-items"], "text": "Dew-covered branch"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dexterous prayer scroll"}
 {"sources": ["cache-items", "items"], "text": "Dharok's armour set"}
 {"sources": ["cache-items", "items"], "text": "Dharok's greataxe"}
@@ -4092,6 +4161,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Diamond amulet"}
 {"sources": ["cache-items", "items"], "text": "Diamond amulet (u)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Diamond amulet u"}
+{"sources": ["cache-items"], "text": "Diamond ascension bolts"}
+{"sources": ["cache-items"], "text": "Diamond ascension bolts (e)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Diamond bauble"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Diamond bolt tips"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Diamond bolts"}
@@ -4250,6 +4321,7 @@
 {"sources": ["cache-items", "items"], "text": "Dorgesh-kaan sphere"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dorgeshkaan sphere"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dorgeshuun crossbow"}
+{"sources": ["cache-items"], "text": "Dork"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dossier"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Double ammo mould"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Double eye patch"}
@@ -4445,6 +4517,8 @@
 {"sources": ["cache-items", "items"], "text": "Dragon scimitar (or)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon scimitar or"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon scimitar ornament kit"}
+{"sources": ["cache-items"], "text": "Dragon shortsword"}
+{"sources": ["cache-items"], "text": "Dragon shortsword (cr)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon spear"}
 {"sources": ["cache-items", "items"], "text": "Dragon spear (cr)"}
 {"sources": ["cache-items", "items"], "text": "Dragon spear (p)(cr)"}
@@ -4462,8 +4536,8 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon sq shield g"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon sq shield ornament kit"}
 {"sources": ["cache-items", "items"], "text": "Dragon staff of collection"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon sword"}
-{"sources": ["cache-items", "items"], "text": "Dragon sword (cr)"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon sword"}
+{"sources": ["items"], "text": "Dragon sword (cr)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon thrownaxe"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon token"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dragon warhammer"}
@@ -4530,6 +4604,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Drift net"}
 {"sources": ["cache-items", "items"], "text": "Drinking flask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Druid pouch"}
+{"sources": ["cache-items"], "text": "Druid ribs"}
+{"sources": ["cache-items"], "text": "Druid ribs in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Druid's robe"}
 {"sources": ["cache-items", "items"], "text": "Druid's robe top"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Druidic spell"}
@@ -4564,6 +4640,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dusty key"}
 {"sources": ["cache-items", "items"], "text": "Dusty lamp"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dusty note"}
+{"sources": ["cache-items"], "text": "Dusty ownership note"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dusty scroll"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dwarf"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Dwarf brew"}
@@ -5033,6 +5110,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Exotic flower"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Expeditious bracelet"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Experiment bone"}
+{"sources": ["cache-items"], "text": "Experiment bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Experimental note"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Expert mining gloves"}
 {"sources": ["cache-items", "items"], "text": "Expert potion pack"}
@@ -5165,6 +5243,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fern"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ferocious gloves"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ferret"}
+{"sources": ["cache-items"], "text": "Festive chocchip crunchies"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Festive cinnamon"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Festive cinnamon stick"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Festive egg"}
@@ -5227,6 +5306,7 @@
 {"sources": ["cache-items", "items"], "text": "Fire element staff crown"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fire feather"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fire giant bone"}
+{"sources": ["cache-items"], "text": "Fire giant bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fire max cape"}
 {"sources": ["cache-items", "items"], "text": "Fire max cape (broken)"}
 {"sources": ["cache-items", "items"], "text": "Fire max cape (l)"}
@@ -5378,6 +5458,8 @@
 {"sources": ["cache-items", "items"], "text": "Four-poster bed"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fourposter bed"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fox"}
+{"sources": ["cache-items"], "text": "Fox bone"}
+{"sources": ["cache-items"], "text": "Fox bone in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Fox fluff"}
 {"sources": ["cache-items", "items"], "text": "Fox fur"}
 {"sources": ["cache-items", "items"], "text": "Fox whistle"}
@@ -5387,6 +5469,10 @@
 {"sources": ["cache-items", "items"], "text": "Fragment 1"}
 {"sources": ["cache-items", "items"], "text": "Fragment 2"}
 {"sources": ["cache-items", "items"], "text": "Fragment 3"}
+{"sources": ["cache-items"], "text": "Fragment of burning fire"}
+{"sources": ["cache-items"], "text": "Fragment of deep water"}
+{"sources": ["cache-items"], "text": "Fragment of living earth"}
+{"sources": ["cache-items"], "text": "Fragment of whispering wind"}
 {"sources": ["cache-items", "items"], "text": "Frank's print"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Franks print"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Free to play starter pack"}
@@ -5403,6 +5489,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik cyan cloak"}
 {"sources": ["cache-items", "items"], "text": "Fremennik echo orb"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik gloves"}
+{"sources": ["cache-items"], "text": "Fremennik graceful ornament kit"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik green cloak"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik grey cloak"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik grey shirt"}
@@ -5415,6 +5502,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik red cloak"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik red shirt"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik robe"}
+{"sources": ["cache-items"], "text": "Fremennik sail fabric"}
 {"sources": ["cache-items", "items"], "text": "Fremennik salvage"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fremennik sea boots"}
 {"sources": ["cache-items", "items"], "text": "Fremennik sea boots 1"}
@@ -5430,6 +5518,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fresh crab shell"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fresh easter egg"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fresh fish"}
+{"sources": ["cache-items"], "text": "Fresh leaves"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fresh monkfish"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fresh start helper"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Fried mushrooms"}
@@ -5444,6 +5533,8 @@
 {"sources": ["cache-items", "items"], "text": "Frog-leather boots"}
 {"sources": ["cache-items", "items"], "text": "Frog-leather chaps"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Frogburger"}
+{"sources": ["cache-items"], "text": "Frogeel spine"}
+{"sources": ["cache-items"], "text": "Frogeel spine in vinegar"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Frogleather body"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Frogleather boots"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Frogleather chaps"}
@@ -5529,6 +5620,7 @@
 {"sources": ["cache-items", "items"], "text": "Garlic cocktail"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Garlic powder"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gas mask"}
+{"sources": ["cache-items"], "text": "Gatestone"}
 {"sources": ["cache-items", "items"], "text": "Gatherer scroll"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gauntlet cape"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gazebo"}
@@ -5563,9 +5655,11 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ghostly gloves"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ghostly hood"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ghostly robe"}
+{"sources": ["cache-items"], "text": "Ghostly sail fabric"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ghosts skull"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ghostspeak amulet"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ghoul bone"}
+{"sources": ["cache-items"], "text": "Ghoul bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ghoul champion scroll"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ghrazi rapier"}
 {"sources": ["cache-items", "items"], "text": "Ghrim's book"}
@@ -5576,6 +5670,7 @@
 {"sources": ["cache-items"], "text": "Giant Dwarf"}
 {"sources": ["cache-items", "items"], "text": "Giant Squirrel"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Giant bat wing"}
+{"sources": ["cache-items"], "text": "Giant bat wing in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Giant blue krill"}
 {"sources": ["cache-items", "items"], "text": "Giant bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Giant boot"}
@@ -5598,6 +5693,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Giant pouch"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Giant present"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Giant rat bone"}
+{"sources": ["cache-items"], "text": "Giant rat bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Giant seaweed"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Giant squirrel"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Giant stopwatch"}
@@ -5708,6 +5804,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gnome amulet"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gnome bench"}
 {"sources": ["cache-items", "items"], "text": "Gnome child backpack"}
+{"sources": ["cache-items"], "text": "Gnome child bone"}
+{"sources": ["cache-items"], "text": "Gnome child bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gnome child hat"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gnome child icon"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gnome child mask"}
@@ -5727,6 +5825,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goat dung"}
 {"sources": ["cache-items", "items"], "text": "Goat horn"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goat horn dust"}
+{"sources": ["cache-items"], "text": "Goat ribs"}
+{"sources": ["cache-items"], "text": "Goat ribs in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goblin book"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goblin champion scroll"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goblin decorations"}
@@ -5741,6 +5841,7 @@
 {"sources": ["cache-items", "items"], "text": "Goblin potion(3)"}
 {"sources": ["cache-items", "items"], "text": "Goblin potion(4)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goblin skull"}
+{"sources": ["cache-items"], "text": "Goblin skull in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goblin stew"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goblin symbol book"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Goblin village sphere"}
@@ -6205,6 +6306,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Guthix symbol"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Guthixian icon"}
 {"sources": ["cache-items", "items"], "text": "Guthixian paint"}
+{"sources": ["cache-items"], "text": "Guthixian root"}
 {"sources": ["cache-items", "items"], "text": "Guthixian temple teleport"}
 {"sources": ["cache-items", "items"], "text": "Gwyna's fabric roll"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Gypsum"}
@@ -6359,6 +6461,8 @@
 {"sources": ["cache-items", "items"], "text": "Heavy ballista (or)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Heavy ballista or"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Heavy ballista ornament kit"}
+{"sources": ["cache-items"], "text": "Heavy bonesack"}
+{"sources": ["cache-items"], "text": "Heavy bonesack (open)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Heavy box"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Heavy casket"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Heavy frame"}
@@ -6404,6 +6508,8 @@
 {"sources": ["cache-items", "items"], "text": "High-level plants"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Highlevel plants"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Highwayman mask"}
+{"sources": ["cache-items"], "text": "Hill giant bone"}
+{"sources": ["cache-items"], "text": "Hill giant bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Hill giant club"}
 {"sources": ["cache-items", "items"], "text": "Histories of the Hallowland"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Histories of the hallowland"}
@@ -6451,6 +6557,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Holy water"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Holy wraps"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Holy wrench"}
+{"sources": ["cache-items"], "text": "Honey buzzard"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Honey locust"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Honourable blessing"}
 {"sources": ["cache-items"], "text": "Hood of Ruin"}
@@ -6463,6 +6570,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Hoop and stick"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Hoop snake"}
 {"sources": ["cache-items", "items"], "text": "Horizon's lure"}
+{"sources": ["cache-items"], "text": "Horn of Bran"}
 {"sources": ["cache-items", "items"], "text": "Horn of Plenty"}
 {"sources": ["cache-items", "items"], "text": "Horn of Plenty (empty)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Hornwood helm"}
@@ -6531,6 +6639,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Human bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Human emblem"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Human eye"}
+{"sources": ["cache-items"], "text": "Human head"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Humongous snowball"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Hunk of crystal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Hunter cape"}
@@ -6607,6 +6716,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ice diamond"}
 {"sources": ["cache-items", "items"], "text": "Ice element staff crown"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ice giant ribs"}
+{"sources": ["cache-items"], "text": "Ice giant ribs in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ice gloves"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ice plateau teleport"}
 {"sources": ["cache-items", "items"], "text": "Ice quartz"}
@@ -6752,6 +6862,8 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Infernal harpoon or"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Infernal harpoon uncharged"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Infernal mage"}
+{"sources": ["cache-items"], "text": "Infernal mage bone"}
+{"sources": ["cache-items"], "text": "Infernal mage bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Infernal max cape"}
 {"sources": ["cache-items", "items"], "text": "Infernal max cape (broken)"}
 {"sources": ["cache-items", "items"], "text": "Infernal max cape (l)"}
@@ -6775,6 +6887,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Infinity gloves"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Infinity hat"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Infinity top"}
+{"sources": ["cache-items"], "text": "Infused arctic pine stake"}
 {"sources": ["cache-items", "items"], "text": "Infused earth talisman"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Infused wand"}
 {"sources": ["cache-items", "items"], "text": "Infused water talisman"}
@@ -6798,6 +6911,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Inquisitors hauberk"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Inquisitors mace"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Inquisitors plateskirt"}
+{"sources": ["cache-items"], "text": "Insect net"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Insect repellent"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Instruction manual"}
 {"sources": ["cache-items"], "text": "Instrument"}
@@ -6945,6 +7059,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron set lg"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron set sk"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron sheet"}
+{"sources": ["cache-items"], "text": "Iron shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron sickle"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron spear"}
 {"sources": ["cache-items", "items"], "text": "Iron spear(kp)"}
@@ -6956,7 +7071,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron spit"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron sq shield"}
 {"sources": ["cache-items", "items"], "text": "Iron staff of collection"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Iron thrownaxe"}
 {"sources": ["cache-items", "items"], "text": "Iron trimmed set (lg)"}
 {"sources": ["cache-items", "items"], "text": "Iron trimmed set (sk)"}
@@ -6993,6 +7108,7 @@
 {"sources": ["cache-items", "items"], "text": "Ixcoztic white"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Jack lantern mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Jackal bone"}
+{"sources": ["cache-items"], "text": "Jackal bone in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Jad jumper"}
 {"sources": ["cache-items", "items"], "text": "Jad plush"}
 {"sources": ["cache-items", "items"], "text": "Jad slippers"}
@@ -7075,6 +7191,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Jewels"}
 {"sources": ["cache-items", "items"], "text": "Jim's wet cloth"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Jogre bone"}
+{"sources": ["cache-items"], "text": "Jogre bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Jogre bonemeal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Jogre bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Jogre champion scroll"}
@@ -7218,6 +7335,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Khazard cell keys"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Khazard helmet"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Khazard teleport"}
+{"sources": ["cache-items"], "text": "Killer wasp dart"}
+{"sources": ["cache-items"], "text": "Killer wasp sting"}
 {"sources": ["cache-items", "items"], "text": "Killer's knife"}
 {"sources": ["cache-items", "items"], "text": "Killer's print"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Killers knife"}
@@ -7484,6 +7603,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Left skull half"}
 {"sources": ["cache-items", "items"], "text": "Left-handed banana"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Lefthanded banana"}
+{"sources": ["cache-items"], "text": "Leftovers"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Legendary cocktail"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Legendary red rose seed"}
 {"sources": ["cache-items", "items"], "text": "Legends of the Mountain"}
@@ -7503,6 +7623,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Lesser magic cage"}
 {"sources": ["cache-items", "items"], "text": "Lesser nagua"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Letter"}
+{"sources": ["cache-items"], "text": "Letter from santa"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Letter to surok"}
 {"sources": ["cache-items", "items"], "text": "Letvek"}
 {"sources": ["cache-items", "items"], "text": "Letvek in a bucket"}
@@ -7588,7 +7709,14 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Little nightmare"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Little parasite"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Little snowball"}
+{"sources": ["cache-items"], "text": "Living record (tier 1)"}
+{"sources": ["cache-items"], "text": "Living record (tier 2)"}
+{"sources": ["cache-items"], "text": "Living record (tier 3)"}
+{"sources": ["cache-items"], "text": "Living record (tier 4)"}
+{"sources": ["cache-items"], "text": "Living record (tier 5)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Lizardkicker"}
+{"sources": ["cache-items"], "text": "Lizardman bone"}
+{"sources": ["cache-items"], "text": "Lizardman bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Lizardman egg"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Lizardman fang"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Loach"}
@@ -7693,6 +7821,8 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Lunch by the lancalliums"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Lutwidge and the moonfly"}
 {"sources": ["cache-items", "items"], "text": "Lye paste"}
+{"sources": ["cache-items"], "text": "Lynx bone"}
+{"sources": ["cache-items"], "text": "Lynx bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Lyre"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "M sigil"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "M treasure chest"}
@@ -7711,7 +7841,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic beans"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic bird house"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic box"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic butterfly net"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic butterfly net"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic cape"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic cape rack"}
 {"sources": ["cache-items", "items"], "text": "Magic cape(t)"}
@@ -7720,6 +7850,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic chest"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic comp bow"}
 {"sources": ["cache-items", "items"], "text": "Magic dolmen"}
+{"sources": ["cache-items"], "text": "Magic dust"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic egg"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic egg ball"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic essence"}
@@ -7737,8 +7868,10 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic gold feather"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic hood"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Magic imp box pack"}
+{"sources": ["cache-items"], "text": "Magic insect net"}
 {"sources": ["cache-items", "items"], "text": "Magic lamp"}
 {"sources": ["cache-items", "items"], "text": "Magic lamp (magic)"}
+{"sources": ["cache-items"], "text": "Magic lamp (prayer)"}
 {"sources": ["cache-items", "items"], "text": "Magic lamp (slayer)"}
 {"sources": ["cache-items", "items"], "text": "Magic lamp (strength)"}
 {"sources": ["cache-items", "items"], "text": "Magic lamp (thieving)"}
@@ -8132,6 +8265,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mime legs"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mime mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mime top"}
+{"sources": ["cache-items"], "text": "Mimi"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mimic"}
 {"sources": ["cache-items", "items"], "text": "Mimic scroll case"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Minced meat"}
@@ -8174,6 +8308,8 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Minor head"}
 {"sources": ["cache-items", "items"], "text": "Minor master scroll case"}
 {"sources": ["cache-items", "items"], "text": "Minor medium scroll case"}
+{"sources": ["cache-items"], "text": "Minotaur bone"}
+{"sources": ["cache-items"], "text": "Minotaur bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mint cake"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mirror"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mirror shield"}
@@ -8312,6 +8448,7 @@
 {"sources": ["cache-items", "items"], "text": "Mithril set (sk)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mithril set lg"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mithril set sk"}
+{"sources": ["cache-items"], "text": "Mithril shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mithril spear"}
 {"sources": ["cache-items", "items"], "text": "Mithril spear(kp)"}
 {"sources": ["cache-items", "items"], "text": "Mithril spear(p)"}
@@ -8321,7 +8458,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mithril spearp"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mithril sq shield"}
 {"sources": ["cache-items", "items"], "text": "Mithril staff of collection"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mithril sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mithril sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mithril thrownaxe"}
 {"sources": ["cache-items", "items"], "text": "Mithril trimmed set (lg)"}
 {"sources": ["cache-items", "items"], "text": "Mithril trimmed set (sk)"}
@@ -8359,6 +8496,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Modern day morytania"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mogre"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mogre bone"}
+{"sources": ["cache-items"], "text": "Mogre bone in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Mogre head"}
 {"sources": ["cache-items", "items"], "text": "Mogre mace"}
 {"sources": ["cache-items", "items"], "text": "Mokhaiotl cloth"}
@@ -8386,6 +8524,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Monkey magic"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Monkey nuts"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Monkey paw"}
+{"sources": ["cache-items"], "text": "Monkey paw in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Monkey skin"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Monkey skull"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Monkey tail"}
@@ -8474,6 +8613,7 @@
 {"sources": ["cache-items", "items"], "text": "Mos le'harmless teleport"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mos leharmless teleport"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Moss giant bone"}
+{"sources": ["cache-items"], "text": "Moss giant bone in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Moss lizard tail"}
 {"sources": ["cache-items", "items"], "text": "Mosschin's bone"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mosschins bone"}
@@ -8520,6 +8660,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mud rune"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Muddy key"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Muddy rock"}
+{"sources": ["cache-items"], "text": "Mudfoot"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mudskipper hat"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Mudskipper hide"}
 {"sources": ["cache-items", "items"], "text": "Mulch"}
@@ -8736,6 +8877,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Newcomer map"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Newly made crystal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Newspaper"}
+{"sources": ["cache-items"], "text": "Newspaper cutting"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Nexling"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Nice hedge"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Nice tree"}
@@ -8868,6 +9010,8 @@
 {"sources": ["cache-items", "items"], "text": "Oathplate slayer helmet"}
 {"sources": ["cache-items", "items"], "text": "Oathplate slayer helmet (i)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Obelisk"}
+{"sources": ["cache-items"], "text": "Obligator"}
+{"sources": ["cache-items"], "text": "Obligator (uncharged)"}
 {"sources": ["cache-items", "items"], "text": "Observations"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Observatory lens"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Obsidian amulet"}
@@ -8915,6 +9059,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ogre gate key"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ogre relic"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ogre ribs"}
+{"sources": ["cache-items"], "text": "Ogre ribs in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ogre tooth"}
 {"sources": ["cache-items", "items"], "text": "Ohn's diary"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ohns diary"}
@@ -8984,6 +9129,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Onyx amulet"}
 {"sources": ["cache-items", "items"], "text": "Onyx amulet (u)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Onyx amulet u"}
+{"sources": ["cache-items"], "text": "Onyx ascension bolts"}
+{"sources": ["cache-items"], "text": "Onyx ascension bolts (e)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Onyx bolt tips"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Onyx bolts"}
 {"sources": ["cache-items", "items"], "text": "Onyx bolts (e)"}
@@ -9094,6 +9241,9 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Organ"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Origami balloon"}
 {"sources": ["cache-items", "items"], "text": "Orikalkum gravel"}
+{"sources": ["cache-items"], "text": "Orion"}
+{"sources": ["cache-items"], "text": "Ork skull"}
+{"sources": ["cache-items"], "text": "Ork skull in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ornament"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ornamental globe"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ornate banner stand"}
@@ -9159,6 +9309,9 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pages"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Paintbrush"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Painted fake magic egg"}
+{"sources": ["cache-items"], "text": "Painted kiteshield"}
+{"sources": ["cache-items"], "text": "Painted shortbow"}
+{"sources": ["cache-items"], "text": "Painted shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Paladin"}
 {"sources": ["cache-items", "items"], "text": "Paladin's badge"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Paladins badge"}
@@ -9230,11 +9383,15 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Penguin bongos"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Penguin mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pentamid"}
+{"sources": ["cache-items"], "text": "Perfect cabbage"}
+{"sources": ["cache-items"], "text": "Perfect cabbage stew"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Perfect gingerbread"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Perfect gold bar"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Perfect gold ore"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Perfect necklace"}
+{"sources": ["cache-items"], "text": "Perfect potato"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Perfect ring"}
+{"sources": ["cache-items"], "text": "Perfect rosemary"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Perfect shell"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Perfect snail shell"}
 {"sources": ["cache-items", "items"], "text": "Perfected quetzal whistle"}
@@ -9348,6 +9505,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pink robe top"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pink rose seed"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pink skirt"}
+{"sources": ["cache-items"], "text": "Pink snelm"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pink stained full helm"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pink stained platebody"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pink stained platelegs"}
@@ -9577,6 +9735,7 @@
 {"sources": ["cache-items", "items"], "text": "Prayer regeneration potion(2)"}
 {"sources": ["cache-items", "items"], "text": "Prayer regeneration potion(3)"}
 {"sources": ["cache-items", "items"], "text": "Prayer regeneration potion(4)"}
+{"sources": ["cache-items"], "text": "Prayer to Brassica"}
 {"sources": ["cache-items", "items"], "text": "Prayer xp"}
 {"sources": ["cache-items", "items"], "text": "Pre-nature amulet"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Preform"}
@@ -9727,6 +9886,8 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Puzzle box master"}
 {"sources": ["cache-items", "items"], "text": "Pygmy kraken ink sac"}
 {"sources": ["cache-items", "items"], "text": "Pygmy kraken tentacle"}
+{"sources": ["cache-items"], "text": "Pyjama bottoms"}
+{"sources": ["cache-items"], "text": "Pyjama top"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pyramid top"}
 {"sources": ["cache-items", "items"], "text": "Pyre fox"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Pyre logs"}
@@ -9755,6 +9916,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "R sigil"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rabbit"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rabbit bone"}
+{"sources": ["cache-items"], "text": "Rabbit bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rabbit foot"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rabbit mould"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rabbit snare"}
@@ -9831,6 +9993,7 @@
 {"sources": ["cache-items", "items"], "text": "Ram mask"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ram skull"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ram skull helm"}
+{"sources": ["cache-items"], "text": "Ram skull in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ramrod"}
 {"sources": ["cache-items", "items"], "text": "Ranarr potion (unf)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ranarr potion unf"}
@@ -9886,6 +10049,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rare fossilised tusk"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rashiliyia corpse"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rat bone"}
+{"sources": ["cache-items"], "text": "Rat bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rat poison"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rat pole"}
 {"sources": ["cache-items", "items"], "text": "Rat's paper"}
@@ -10051,6 +10215,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Red cavalier"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Red chinchompa"}
 {"sources": ["cache-items", "items"], "text": "Red chinchompa tuft"}
+{"sources": ["cache-items"], "text": "Red christmas present"}
 {"sources": ["cache-items", "items"], "text": "Red circle"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Red cog"}
 {"sources": ["cache-items", "items"], "text": "Red crab"}
@@ -10212,6 +10377,7 @@
 {"sources": ["cache-items", "items"], "text": "Resper-holos poison"}
 {"sources": ["cache-items", "items"], "text": "Restoration dolmen"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Restoration pool"}
+{"sources": ["cache-items"], "text": "Restorative dew"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Restore mix"}
 {"sources": ["cache-items", "items"], "text": "Restore mix(1)"}
 {"sources": ["cache-items", "items"], "text": "Restore mix(2)"}
@@ -10424,6 +10590,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rogues revenge"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Roll"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rolling pin"}
+{"sources": ["cache-items"], "text": "Rondache"}
 {"sources": ["cache-items", "items"], "text": "Root kindling"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rope"}
 {"sources": ["cache-items", "items"], "text": "Rope bell-pull"}
@@ -10682,6 +10849,7 @@
 {"sources": ["cache-items", "items"], "text": "Rune shield (h4)"}
 {"sources": ["cache-items", "items"], "text": "Rune shield (h5)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rune shield h"}
+{"sources": ["cache-items"], "text": "Rune shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rune spear"}
 {"sources": ["cache-items", "items"], "text": "Rune spear(kp)"}
 {"sources": ["cache-items", "items"], "text": "Rune spear(p)"}
@@ -10691,7 +10859,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rune spearp"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rune sq shield"}
 {"sources": ["cache-items", "items"], "text": "Rune staff of collection"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rune sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rune sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Rune thrownaxe"}
 {"sources": ["cache-items", "items"], "text": "Rune trimmed set (lg)"}
 {"sources": ["cache-items", "items"], "text": "Rune trimmed set (sk)"}
@@ -10778,6 +10946,7 @@
 {"sources": ["cache-items", "items"], "text": "Salamander claw"}
 {"sources": ["cache-items", "items"], "text": "Salax salt"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Salmon"}
+{"sources": ["cache-items"], "text": "Salt-crusted lamp"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Salted chocolate mix"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Salted easter egg"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Saltpetre"}
@@ -10986,6 +11155,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Scrap paper"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Scrapey bark"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Scrapey tree logs"}
+{"sources": ["cache-items"], "text": "Scratched note"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Scrawled note"}
 {"sources": ["cache-items", "items"], "text": "Scrawled notebook"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Scrawled notes"}
@@ -11032,6 +11202,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Sea turtle"}
 {"sources": ["cache-items"], "text": "Sea-soaked bowstring"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Seagull wing"}
+{"sources": ["cache-items"], "text": "Seagull wing in vinegar"}
 {"sources": ["cache-items"], "text": "Seal of Passage"}
 {"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Seal of passage"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Sealed letter"}
@@ -11065,8 +11236,10 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Secret santa present red"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Secret way map"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Security book"}
+{"sources": ["cache-items"], "text": "Sedridor's staff"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Seed box"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Seed dibber"}
+{"sources": ["cache-items"], "text": "Seed of growth"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Seed pack"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Seeds"}
 {"sources": ["cache-items", "items"], "text": "Seeking adamant arrow"}
@@ -11826,6 +11999,7 @@
 {"sources": ["cache-items", "items"], "text": "Snake over-cooked"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Snake overcooked"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Snake spine"}
+{"sources": ["cache-items"], "text": "Snake spine in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Snake weed"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Snakeskin"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Snakeskin bandana"}
@@ -11872,14 +12046,18 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Soft clay pack"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Soggy bread"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Soggy journal"}
+{"sources": ["cache-items"], "text": "Soggy ownership note"}
 {"sources": ["cache-items", "items"], "text": "Soiled page"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Sole"}
 {"sources": ["cache-items", "items"], "text": "Solid key"}
 {"sources": ["cache-items", "items"], "text": "Solus's hat"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Soluss hat"}
+{"sources": ["cache-items"], "text": "Sorebones bone"}
+{"sources": ["cache-items"], "text": "Sorebones bone in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Soul Journey"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Soul bearer"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Soul cape"}
+{"sources": ["cache-items"], "text": "Soul essence"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Soul fragment"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Soul journey"}
 {"sources": ["cache-items", "items"], "text": "Soul nerve"}
@@ -12002,6 +12180,7 @@
 {"sources": ["cache-items", "items"], "text": "Spring sq'irkjuice"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Spring sqirk"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Spring sqirkjuice"}
+{"sources": ["cache-items"], "text": "Sprout spy"}
 {"sources": ["cache-items", "items"], "text": "Spyglass"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Square sandwich"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Square shield"}
@@ -12222,6 +12401,7 @@
 {"sources": ["cache-items", "items"], "text": "Steel set (sk)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel set lg"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel set sk"}
+{"sources": ["cache-items"], "text": "Steel shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel spear"}
 {"sources": ["cache-items", "items"], "text": "Steel spear(kp)"}
 {"sources": ["cache-items", "items"], "text": "Steel spear(p)"}
@@ -12232,7 +12412,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel sq shield"}
 {"sources": ["cache-items", "items"], "text": "Steel staff of collection"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel studs"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel thrownaxe"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Steel torches"}
 {"sources": ["cache-items", "items"], "text": "Steel trimmed set (lg)"}
@@ -12337,6 +12517,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Stripy pirate shirt"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Strong cell"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Strong cup of tea"}
+{"sources": ["cache-items"], "text": "Strong sticks"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Strongbones bone"}
 {"sources": ["cache-items", "items"], "text": "Strongbones' bone"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Stronghold notes"}
@@ -12415,6 +12596,7 @@
 {"sources": ["cache-items", "items"], "text": "Sunfire splinters"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Sunflower"}
 {"sources": ["cache-items", "items"], "text": "Sunken rum"}
+{"sources": ["cache-items"], "text": "Sunken treasure"}
 {"sources": ["cache-items", "items"], "text": "Sunlight antelope"}
 {"sources": ["cache-items", "items"], "text": "Sunlight antelope antler"}
 {"sources": ["cache-items", "items"], "text": "Sunlight antelope fur"}
@@ -12815,6 +12997,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Terrifying charm"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Terror dog"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Terrorbird wing"}
+{"sources": ["cache-items"], "text": "Terrorbird wing in vinegar"}
 {"sources": ["cache-items", "items"], "text": "Test kebab"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Tetra"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Th anniversary boots"}
@@ -12837,6 +13020,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Thatch spar dense"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Thatch spar light"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Thatch spar med"}
+{"sources": ["cache-items"], "text": "The Bib Vol. 1: Seeds of Truth"}
 {"sources": ["cache-items", "items"], "text": "The Butcher"}
 {"sources": ["cache-items"], "text": "The Desert"}
 {"sources": ["cache-items", "items"], "text": "The Eight Clans"}
@@ -12848,6 +13032,7 @@
 {"sources": ["cache-items", "items"], "text": "The Truth Behind the Myth (excerpt)"}
 {"sources": ["cache-items", "items"], "text": "The Turncloak"}
 {"sources": ["cache-items", "items"], "text": "The Wild Hunt"}
+{"sources": ["cache-items"], "text": "The blind seer"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "The butcher"}
 {"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "The desert"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "The desert trout  ships log"}
@@ -13095,6 +13280,8 @@
 {"sources": ["cache-items", "items"], "text": "Torstol potion (unf)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Torstol potion unf"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Torstol seed"}
+{"sources": ["cache-items"], "text": "Tortoise bone"}
+{"sources": ["cache-items"], "text": "Tortoise bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Tortoise shell"}
 {"sources": ["cache-items", "items"], "text": "Tortugan scute"}
 {"sources": ["cache-items", "items"], "text": "Tortugan shield"}
@@ -13206,10 +13393,12 @@
 {"sources": ["cache-items", "items"], "text": "Trailblazer trousers (t3)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Trailblazer trousers t"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Training arrows"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Training bow"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Training bow"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Training manual"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Training shield"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Training sword"}
+{"sources": ["cache-items"], "text": "Training shortbow"}
+{"sources": ["cache-items"], "text": "Training shortsword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Training sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Transdimensional notes"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Translated note"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Translated notes"}
@@ -13287,6 +13476,7 @@
 {"sources": ["cache-items", "items"], "text": "Tristessa's Tragedy"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Tristessas tragedy"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Troll bone"}
+{"sources": ["cache-items"], "text": "Troll bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Troll guard"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Troll potion"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Troll thistle"}
@@ -13314,6 +13504,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Tuna and corn"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Tuna potato"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Turoth"}
+{"sources": ["cache-items"], "text": "Turoth leg"}
+{"sources": ["cache-items"], "text": "Turoth leg in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Turquoise boots"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Turquoise hat"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Turquoise robe bottoms"}
@@ -13422,6 +13614,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ugthanki dung"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ugthanki kebab"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ugthanki meat"}
+{"sources": ["cache-items"], "text": "Ugthanki ribs"}
+{"sources": ["cache-items"], "text": "Ugthanki ribs in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ultimate ironman helm"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ultimate ironman platebody"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ultimate ironman platelegs"}
@@ -13472,6 +13666,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Undead chicken"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Undead combat dummy"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Undead cow ribs"}
+{"sources": ["cache-items"], "text": "Undead cow ribs in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Undead twigs"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Unfermented wine"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Unfinished batta"}
@@ -13498,6 +13693,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Unholy mould"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Unholy symbol"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Unicorn bone"}
+{"sources": ["cache-items"], "text": "Unicorn bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Unicorn horn"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Unicorn horn dust"}
 {"sources": ["cache-items", "items"], "text": "Unidentified fragment (combat)"}
@@ -13564,9 +13760,13 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Valve wheel"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vampyre"}
 {"sources": ["cache-items", "items"], "text": "Vampyre book"}
+{"sources": ["cache-items"], "text": "Vampyre costume bottom"}
+{"sources": ["cache-items"], "text": "Vampyre costume cape"}
+{"sources": ["cache-items"], "text": "Vampyre costume top"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vampyre dust"}
 {"sources": ["cache-items", "items"], "text": "Vampyre kraken ink sac"}
 {"sources": ["cache-items", "items"], "text": "Vampyre kraken tentacle"}
+{"sources": ["cache-items"], "text": "Vampyre monocle"}
 {"sources": ["cache-items", "items"], "text": "Vampyre snail shell"}
 {"sources": ["cache-items", "items"], "text": "Vampyre snelm"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vampyric slayer helmet"}
@@ -13831,6 +14031,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vs shield"}
 {"sources": ["cache-items", "items"], "text": "Vulnerability charm"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vulture wing"}
+{"sources": ["cache-items"], "text": "Vulture wing in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vyre"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vyre noble blazer"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vyre noble coat tails"}
@@ -13853,6 +14054,8 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vyrewatch shoes"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Vyrewatch top"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Waking sleep vial"}
+{"sources": ["cache-items"], "text": "Wallasalki bone"}
+{"sources": ["cache-items"], "text": "Wallasalki bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wampum belt"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wand"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "War blessing"}
@@ -13879,6 +14082,8 @@
 {"sources": ["cache-items", "items"], "text": "Warriors' contract"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Washing bowl"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Washing line"}
+{"sources": ["cache-items"], "text": "Wasp dart"}
+{"sources": ["cache-items"], "text": "Wasp sting"}
 {"sources": ["cache-items", "items"], "text": "Waste-paper basket"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Watch"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Watchman"}
@@ -13912,6 +14117,7 @@
 {"sources": ["cache-items", "items"], "text": "Watering can(6)"}
 {"sources": ["cache-items", "items"], "text": "Watering can(7)"}
 {"sources": ["cache-items", "items"], "text": "Watering can(8)"}
+{"sources": ["cache-items"], "text": "Waterlogged book"}
 {"sources": ["cache-items", "items"], "text": "Waterlogged journal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Watermelon"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Watermelon seed"}
@@ -13954,6 +14160,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Weird gloop"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Weiss fire notes"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Werewolf bone"}
+{"sources": ["cache-items"], "text": "Werewolf bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "West ardougne teleport"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wester banana"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wester chocolate"}
@@ -14029,9 +14236,10 @@
 {"sources": ["cache-items", "items"], "text": "White pumpkin (silly)"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White rose seed"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White scimitar"}
+{"sources": ["cache-items"], "text": "White shortsword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White sq shield"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White sweets"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White toy horsey"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White tree fruit"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "White tree sapling"}
@@ -14127,6 +14335,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Woad leaf"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Woad seed"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wolf bone"}
+{"sources": ["cache-items"], "text": "Wolf bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wolf bonemeal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wolf bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wolf cloak"}
@@ -14169,11 +14378,12 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden shield"}
 {"sources": ["cache-items", "items"], "text": "Wooden shield (g)"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden shield g"}
+{"sources": ["cache-items"], "text": "Wooden shortsword"}
 {"sources": ["cache-items", "items"], "text": "Wooden spikes"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden spoon"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden stock"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden stool"}
-{"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden sword"}
+{"sources": ["items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden sword"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden table"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden torches"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wooden wardrobe"}
@@ -14192,6 +14402,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Worn key"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Woven top"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wrapped oomlie"}
+{"sources": ["cache-items"], "text": "Wrapping paper"}
 {"sources": ["cache-items", "items"], "text": "Wrath nerve"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wrath rune"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wrath talisman"}
@@ -14233,6 +14444,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wyvern bonemeal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wyvern bones"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Wyvern visage"}
+{"sources": ["cache-items"], "text": "Xari"}
 {"sources": ["cache-items", "items"], "text": "Xeric's aid (+)(1)"}
 {"sources": ["cache-items", "items"], "text": "Xeric's aid (+)(2)"}
 {"sources": ["cache-items", "items"], "text": "Xeric's aid (+)(3)"}
@@ -14277,6 +14489,7 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Yellow bead"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Yellow boots"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Yellow cape"}
+{"sources": ["cache-items"], "text": "Yellow christmas present"}
 {"sources": ["cache-items", "items"], "text": "Yellow circle"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Yellow crystal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Yellow dark bow paint"}
@@ -14435,6 +14648,7 @@
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zealots robe bottom"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zealots robe top"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zebo"}
+{"sources": ["cache-items"], "text": "Zeke"}
 {"sources": ["cache-items", "items"], "text": "Zeke's challenge scroll"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zekes challenge scroll"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zen theme"}
@@ -14448,10 +14662,12 @@
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zenyte shard"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Ziggy"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zogre bone"}
+{"sources": ["cache-items"], "text": "Zogre bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zogre bonemeal"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zogre bones"}
 {"sources": ["cache-items", "items"], "text": "Zombie axe"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zombie bone"}
+{"sources": ["cache-items"], "text": "Zombie bone in vinegar"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zombie boots"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zombie champion scroll"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zombie gloves"}
@@ -14463,6 +14679,8 @@
 {"sources": ["cache-items", "items"], "text": "Zombie pirate key"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zombie shirt"}
 {"sources": ["cache-items", "items", "local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zombie trousers"}
+{"sources": ["cache-items"], "text": "Zorya's tome"}
+{"sources": ["cache-items"], "text": "Zorya's tome (uncharged)"}
 {"sources": ["cache-items", "items"], "text": "Zul-andra teleport"}
 {"sources": ["local:dk/dk_item", "local:exampleFiles/example_item"], "text": "Zulandra teleport"}
 {"sources": ["cache-items", "items"], "text": "Zulrah's scales"}

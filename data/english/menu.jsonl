@@ -127,6 +127,7 @@
 {"sources": ["cache-objects"], "text": "Build on"}
 {"sources": ["cache-objects"], "text": "Build-barricade"}
 {"sources": ["cache-objects"], "text": "Build-in"}
+{"sources": ["cache-objects"], "text": "Build-shelter"}
 {"sources": ["cache-objects"], "text": "Build-trap"}
 {"sources": ["cache-items"], "text": "Burgh Teleport"}
 {"sources": ["cache-npcs", "cache-objects", "npc-actions"], "text": "Burn"}
@@ -292,10 +293,12 @@
 {"sources": ["cache-npcs", "npc-actions"], "text": "Claim-slime"}
 {"sources": ["cache-objects"], "text": "Claim-staves"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Claim-trophies"}
+{"sources": ["cache-npcs"], "text": "Claim-weapons"}
 {"sources": ["cache-objects"], "text": "Clamber"}
 {"sources": ["cache-items", "cache-npcs", "cache-objects", "npc-actions"], "text": "Clean"}
 {"sources": ["cache-objects"], "text": "Cleanse"}
 {"sources": ["cache-items", "cache-npcs", "cache-objects", "npc-actions"], "text": "Clear"}
+{"sources": ["cache-objects"], "text": "Clear-debris"}
 {"sources": ["cache-objects"], "text": "Climb"}
 {"sources": ["cache-objects"], "text": "Climb Down"}
 {"sources": ["cache-objects"], "text": "Climb Up"}
@@ -334,7 +337,7 @@
 {"sources": ["cache-items"], "text": "Combine"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Command"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Commission"}
-{"sources": ["cache-items", "cache-objects"], "text": "Commune"}
+{"sources": ["cache-items", "cache-npcs", "cache-objects"], "text": "Commune"}
 {"sources": ["cache-items", "cache-objects"], "text": "Complete"}
 {"sources": ["cache-objects"], "text": "Concentrate-potion"}
 {"sources": ["cache-items"], "text": "Config"}
@@ -360,6 +363,7 @@
 {"sources": ["cache-items"], "text": "Copy to log"}
 {"sources": ["cache-items", "cache-objects"], "text": "Corporeal Beast"}
 {"sources": ["cache-items", "cache-objects"], "text": "Count"}
+{"sources": ["cache-items"], "text": "Count bones"}
 {"sources": ["cache-objects"], "text": "Count-plunder"}
 {"sources": ["cache-items", "cache-objects"], "text": "Crack"}
 {"sources": ["cache-items"], "text": "Crack-open"}
@@ -417,6 +421,8 @@
 {"sources": ["cache-objects"], "text": "Deactivate"}
 {"sources": ["cache-items"], "text": "Debug"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Decant"}
+{"sources": ["cache-npcs"], "text": "Decant-coconut-milk"}
+{"sources": ["cache-npcs"], "text": "Decant-potions"}
 {"sources": ["cache-objects"], "text": "Decapitate"}
 {"sources": ["cache-objects"], "text": "Decorate"}
 {"sources": ["cache-items"], "text": "Deepfin Point"}
@@ -500,7 +506,7 @@
 {"sources": ["cache-objects"], "text": "Empty-Out"}
 {"sources": ["cache-items"], "text": "Enakhra's Temple"}
 {"sources": ["cache-items"], "text": "Enakhra's Temple Entrance"}
-{"sources": ["cache-npcs", "npc-actions"], "text": "Enchant"}
+{"sources": ["cache-items", "cache-npcs", "npc-actions"], "text": "Enchant"}
 {"sources": ["cache-items"], "text": "Enchant-Vials"}
 {"sources": ["cache-items"], "text": "Energy"}
 {"sources": ["cache-objects", "local:dk/dk_menu", "local:exampleFiles/example_menu"], "text": "Enter"}
@@ -523,6 +529,7 @@
 {"sources": ["cache-objects"], "text": "Excavate"}
 {"sources": ["cache-npcs", "cache-objects", "local:dk/dk_menu", "local:exampleFiles/example_menu", "npc-actions"], "text": "Exchange"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Exchange fire cape"}
+{"sources": ["cache-npcs"], "text": "Exchange-all"}
 {"sources": ["cache-npcs", "cache-objects", "npc-actions"], "text": "Exit"}
 {"sources": ["cache-objects"], "text": "Exit-cave"}
 {"sources": ["cache-objects"], "text": "Exit-through"}
@@ -667,6 +674,7 @@
 {"sources": ["cache-npcs", "npc-actions"], "text": "Inflate"}
 {"sources": ["cache-items"], "text": "Info"}
 {"sources": ["cache-npcs"], "text": "Information"}
+{"sources": ["cache-items"], "text": "Infuse"}
 {"sources": ["cache-objects"], "text": "Inject"}
 {"sources": ["cache-objects"], "text": "Insert-core"}
 {"sources": ["cache-items"], "text": "Inside"}
@@ -704,6 +712,7 @@
 {"sources": ["cache-objects"], "text": "Jump-down"}
 {"sources": ["cache-objects"], "text": "Jump-from"}
 {"sources": ["cache-objects"], "text": "Jump-in"}
+{"sources": ["cache-objects"], "text": "Jump-into"}
 {"sources": ["cache-objects"], "text": "Jump-off"}
 {"sources": ["cache-objects"], "text": "Jump-on"}
 {"sources": ["cache-objects"], "text": "Jump-onto"}
@@ -847,7 +856,7 @@
 {"sources": ["cache-objects"], "text": "Look in"}
 {"sources": ["cache-objects"], "text": "Look out"}
 {"sources": ["cache-items"], "text": "Look through"}
-{"sources": ["cache-items", "cache-objects"], "text": "Look-at"}
+{"sources": ["cache-items", "cache-npcs", "cache-objects"], "text": "Look-at"}
 {"sources": ["cache-items", "cache-objects"], "text": "Look-in"}
 {"sources": ["cache-objects"], "text": "Look-in-all"}
 {"sources": ["cache-objects"], "text": "Look-inside"}
@@ -921,7 +930,7 @@
 {"sources": ["cache-items"], "text": "Obor"}
 {"sources": ["cache-npcs", "cache-objects", "npc-actions"], "text": "Observe"}
 {"sources": ["cache-objects"], "text": "Offer-fish"}
-{"sources": ["cache-items", "cache-objects", "local:dk/dk_menu", "local:exampleFiles/example_menu"], "text": "Open"}
+{"sources": ["cache-items", "cache-npcs", "cache-objects", "local:dk/dk_menu", "local:exampleFiles/example_menu"], "text": "Open"}
 {"sources": ["cache-objects"], "text": "Open (normal)"}
 {"sources": ["cache-objects"], "text": "Open (private)"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Open Adventure Paths"}
@@ -1081,7 +1090,8 @@
 {"sources": ["cache-npcs", "cache-objects", "npc-actions"], "text": "Quick-escape"}
 {"sources": ["cache-npcs", "cache-objects"], "text": "Quick-exit"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Quick-falcon"}
-{"sources": ["cache-objects"], "text": "Quick-leave"}
+{"sources": ["cache-npcs"], "text": "Quick-follow"}
+{"sources": ["cache-npcs", "cache-objects"], "text": "Quick-leave"}
 {"sources": ["cache-objects"], "text": "Quick-locate"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Quick-lock"}
 {"sources": ["cache-objects"], "text": "Quick-open"}
@@ -1131,7 +1141,7 @@
 {"sources": ["cache-npcs", "npc-actions"], "text": "Relocate"}
 {"sources": ["cache-items", "cache-objects"], "text": "Reminisce"}
 {"sources": ["cache-items", "cache-npcs", "cache-objects", "local:dk/dk_menu", "local:exampleFiles/example_menu", "npc-actions"], "text": "Remove"}
-{"sources": ["cache-npcs", "npc-actions"], "text": "Remove PvP Protection"}
+{"sources": ["npc-actions"], "text": "Remove PvP Protection"}
 {"sources": ["cache-objects"], "text": "Remove board advert"}
 {"sources": ["cache-items"], "text": "Remove default"}
 {"sources": ["cache-objects"], "text": "Remove-Bone"}
@@ -1145,6 +1155,8 @@
 {"sources": ["cache-items"], "text": "Remove-lid"}
 {"sources": ["cache-items"], "text": "Remove-one"}
 {"sources": ["cache-objects"], "text": "Remove-outfit"}
+{"sources": ["cache-objects"], "text": "Remove-plank"}
+{"sources": ["cache-npcs"], "text": "Remove-protection"}
 {"sources": ["cache-items"], "text": "Remove-rat"}
 {"sources": ["cache-objects"], "text": "Remove-room"}
 {"sources": ["cache-objects"], "text": "Remove-trophy"}
@@ -1165,7 +1177,7 @@
 {"sources": ["cache-objects"], "text": "Resign"}
 {"sources": ["cache-objects"], "text": "Rest"}
 {"sources": ["cache-items"], "text": "Restore"}
-{"sources": ["cache-items"], "text": "Resupply"}
+{"sources": ["cache-items", "cache-npcs"], "text": "Resupply"}
 {"sources": ["cache-objects"], "text": "Resurface"}
 {"sources": ["cache-npcs", "cache-objects", "npc-actions"], "text": "Retrieve"}
 {"sources": ["cache-objects"], "text": "Retrieve-egg"}
@@ -1360,11 +1372,13 @@
 {"sources": ["cache-objects"], "text": "Spin-globe"}
 {"sources": ["cache-items"], "text": "Spirit-tree"}
 {"sources": ["cache-items"], "text": "Split"}
+{"sources": ["cache-npcs"], "text": "Spray"}
 {"sources": ["cache-items"], "text": "Squash"}
 {"sources": ["cache-items"], "text": "Squeeze"}
 {"sources": ["cache-objects"], "text": "Squeeze-Through"}
 {"sources": ["cache-objects"], "text": "Squeeze-past"}
 {"sources": ["cache-objects"], "text": "Squeeze-through"}
+{"sources": ["cache-objects"], "text": "Stake"}
 {"sources": ["cache-items"], "text": "Stamina Boost"}
 {"sources": ["cache-objects"], "text": "Stamp-out"}
 {"sources": ["cache-objects"], "text": "Stand-on"}
@@ -1403,6 +1417,7 @@
 {"sources": ["cache-objects"], "text": "Story"}
 {"sources": ["cache-npcs", "cache-objects", "npc-actions"], "text": "Strike"}
 {"sources": ["cache-items"], "text": "Strings"}
+{"sources": ["cache-items"], "text": "Strip"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Stroke"}
 {"sources": ["cache-items"], "text": "Stronghold"}
 {"sources": ["cache-items", "cache-objects"], "text": "Study"}
@@ -1414,6 +1429,7 @@
 {"sources": ["cache-items"], "text": "Summon Lil Zuk"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "Supply"}
 {"sources": ["cache-items", "cache-npcs", "cache-objects", "npc-actions"], "text": "Swap"}
+{"sources": ["cache-npcs"], "text": "Swap-darts"}
 {"sources": ["cache-objects"], "text": "Swap-options"}
 {"sources": ["cache-objects"], "text": "Swim"}
 {"sources": ["cache-objects"], "text": "Swim to"}
@@ -1458,7 +1474,7 @@
 {"sources": ["cache-objects"], "text": "Take-Vial"}
 {"sources": ["cache-objects"], "text": "Take-Worms"}
 {"sources": ["cache-objects"], "text": "Take-X"}
-{"sources": ["cache-items"], "text": "Take-all"}
+{"sources": ["cache-items", "cache-objects"], "text": "Take-all"}
 {"sources": ["cache-objects"], "text": "Take-any-cargo"}
 {"sources": ["cache-objects"], "text": "Take-axe"}
 {"sources": ["cache-objects"], "text": "Take-beer"}
@@ -1564,7 +1580,7 @@
 {"sources": ["cache-npcs"], "text": "Toggle movement"}
 {"sources": ["cache-npcs"], "text": "Toggle prayers"}
 {"sources": ["cache-objects"], "text": "Toggle warning"}
-{"sources": ["cache-npcs", "npc-actions"], "text": "Toggle warnings"}
+{"sources": ["npc-actions"], "text": "Toggle warnings"}
 {"sources": ["cache-items"], "text": "Toggle-Freeze"}
 {"sources": ["cache-items"], "text": "Toggle-absorption"}
 {"sources": ["cache-items"], "text": "Toggle-activity"}
@@ -1575,10 +1591,11 @@
 {"sources": ["cache-npcs", "npc-actions"], "text": "Toggle-vials"}
 {"sources": ["cache-items"], "text": "Toggle-view"}
 {"sources": ["cache-objects"], "text": "Toggle-warning"}
+{"sources": ["cache-npcs"], "text": "Toggle-warnings"}
 {"sources": ["cache-items"], "text": "Tool-leprechauns"}
 {"sources": ["cache-objects"], "text": "Top-Floor"}
 {"sources": ["cache-objects"], "text": "Top-floor"}
-{"sources": ["cache-items", "cache-objects"], "text": "Touch"}
+{"sources": ["cache-items", "cache-npcs", "cache-objects"], "text": "Touch"}
 {"sources": ["cache-items"], "text": "Track-current"}
 {"sources": ["cache-npcs", "local:dk/dk_menu", "local:exampleFiles/example_menu", "npc-actions"], "text": "Trade"}
 {"sources": ["local:dk/dk_menu", "local:exampleFiles/example_menu"], "text": "Trade with"}

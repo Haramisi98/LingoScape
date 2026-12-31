@@ -6,9 +6,9 @@ from pathlib import Path
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
-CACHE_REV = "c3d25660cf90b5ad56ae5e705a138f57a7dc7b24"
+CACHE_REV = "2dd6e68b540c1bd42c832836a54605e009ecc025"
 BOX_REV = "1c4e3b58db6f03e5fe150fe6a7f25e9eadc82624"
-CACHE_BASE = f"https://media.githubusercontent.com/media/wvanderp/osrs-db/{CACHE_REV}/"
+CACHE_BASE = f"https://raw.githubusercontent.com/wvanderp/osrs-db/{CACHE_REV}/"
 BOX_BASE = f"https://raw.githubusercontent.com/RSPSApp/osrsreboxed-db/{BOX_REV}/"
 SOURCES = [
     (f"cache-{kind}", CACHE_BASE + f"data/{kind}.g.json", "osrs-db")
