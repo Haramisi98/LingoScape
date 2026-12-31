@@ -18,12 +18,14 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "'Transmute' The Alchemist"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "1337sp34kr"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "1v1 Tournament Guide"}
+{"sources": ["cache-npcs"], "text": "2Fast4U"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "50% Luke"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00efef>Portal</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Abyssal portal</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Adamantite ore</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Ammunition crate</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Ancestral Glyph</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Animated Sword</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Augur Metzli</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Barricade</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Barrier</col>"}
@@ -37,7 +39,9 @@
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Burning Orb</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Cage</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Catalyst</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Cauldron</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Chair</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Chest</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Chicken Egg</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Chosen Aluinus</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Coal</col>"}
@@ -52,6 +56,7 @@
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Crystallised helm</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>DPS CALC</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Dead Monk</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Demonic rift</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Dragon Egg</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Dragon head</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Earth spell</col>"}
@@ -94,6 +99,7 @@
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Iceberg</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Icicles</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Inactive spirit pool</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Inert Guardian</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Iron ore</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Jack-o'-Lantern</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Jaguar Egg</col>"}
@@ -137,6 +143,7 @@
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Pillar</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Portal</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Resonance crystal</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Rift</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Ritual circle (blue)</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Ritual circle (green)</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Ritual circle (red)</col>"}
@@ -155,6 +162,7 @@
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Smithing catalyst</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Smoke Totem</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Spirit pool</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Sprite</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Storm Cloud</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Strange Device</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Strange Egg</col>"}
@@ -169,7 +177,9 @@
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Strange tube</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Strong winds</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Supporting Pillar</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Sword</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Tentacle</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>The Blade</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Tin ore</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Tonali Teleporter</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Tornado</col>"}
@@ -177,10 +187,13 @@
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Tree</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Tsunami</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Undead Combat dummy</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Undead tree</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Unfinished Beehive</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Unstable Orb</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Unstable ice</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Vent</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Vine</col>"}
+{"sources": ["cache-npcs"], "text": "<col=00ffff>Void Vine</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Volatile earth</col>"}
 {"sources": ["cache-npcs", "npc-actions"], "text": "<col=00ffff>Water spell</col>"}
 {"sources": ["cache-npcs"], "text": "<col=00ffff>Wave</col>"}
@@ -568,6 +581,8 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Alina"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Alisha the Hag"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Allanna"}
+{"sources": ["cache-npcs"], "text": "Alliance Navigator"}
+{"sources": ["cache-npcs"], "text": "Alliance builder"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Almera"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Alomone"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Alpaca"}
@@ -598,6 +613,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "An old Dwarf"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ana"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Anaire"}
+{"sources": ["cache-npcs"], "text": "Ancient Banshee"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Ancient Custodian"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ancient Fungi"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ancient Ghost"}
@@ -613,6 +629,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Andros Mai"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Aneirin"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Angel"}
+{"sources": ["cache-npcs"], "text": "Angela"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Angelo"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Angry barbarian spirit"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Angry bear"}
@@ -668,6 +685,8 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Archeio"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Archer"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Archibald"}
+{"sources": ["cache-npcs"], "text": "Archie"}
+{"sources": ["cache-npcs"], "text": "Archive Guardian"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Archmage Sedridor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Archpriest of the Unicorn"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Arcuani"}
@@ -688,6 +707,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Arianwyn (hard)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Aris"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Aristarchus"}
+{"sources": ["cache-npcs"], "text": "Armacus Selles"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Armadylean guard"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Armod"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Armour salesman"}
@@ -706,7 +726,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Art"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Art Critic Jacques"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Arthur"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Arthur the Clue Hunter"}
+{"sources": ["npc-actions", "npc-names"], "text": "Arthur the Clue Hunter"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Artima"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Artimeus"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Artio"}
@@ -1041,6 +1061,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Banana"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Bandit"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Bandit Leader"}
+{"sources": ["cache-npcs"], "text": "Bandit cactus cultivator"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Bandit champion"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Bandit shopkeeper"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Bandosian guard"}
@@ -1049,7 +1070,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Bank buffalo"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Bank guard"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Banker"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Banker tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Banker tutor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Banknote Exchange Merchant"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Banshee"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Baraek"}
@@ -1098,6 +1119,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Bedabin Nomad Guard"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Bedread the bold"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Bee Swarm"}
+{"sources": ["cache-npcs"], "text": "Bee dealer"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Bee keeper"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Beef"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Bees"}
@@ -1141,6 +1163,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Black Guard"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Black Guard Berserker"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Black Heather"}
+{"sources": ["cache-npcs"], "text": "Black Honey Buzzard"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Black Knight"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Black Knight Captain"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Black Knight Titan"}
@@ -1247,6 +1270,7 @@
 {"sources": ["cache-npcs"], "text": "Border Collie puppy"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Border Guard"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Boris"}
+{"sources": ["cache-npcs"], "text": "Bork"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Bork Sigmundson"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Borrokar"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Bosun Zarah"}
@@ -1619,6 +1643,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Cabin Boy Percy"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Cabin boy"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Caden Azro"}
+{"sources": ["cache-npcs"], "text": "Cadmus"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Caerwyn"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Cage"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Caique"}
@@ -1662,6 +1687,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Captain Dudi"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Captain Errdo"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Captain Ginea"}
+{"sources": ["cache-npcs"], "text": "Captain Harlan"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Captain Jack"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Captain Janaway"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Captain Kalt"}
@@ -1797,6 +1823,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Christina Kebbit-Monkfish"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Chronozon"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Chronozon (hard)"}
+{"sources": ["cache-npcs"], "text": "Chubbles"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Chuck"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Chuck up"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Cirdan"}
@@ -1827,6 +1854,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Cockroach"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Coenus"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Col. O'Niall"}
+{"sources": ["cache-npcs"], "text": "Cole"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Colonel Grimsson"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Colonel Radick"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Colossal Hydra"}
@@ -1835,6 +1863,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Combat Test"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Combat Test (maxhit)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Combat stone"}
+{"sources": ["cache-npcs"], "text": "Combo Cameron"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Commander Connad"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Commander Fullore"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Commander Montai"}
@@ -1850,7 +1879,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Construction Worker"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Conwenna"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Cook"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Cooking tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Cooking tutor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Cool Mom227"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Copper longtail"}
 {"sources": ["cache-npcs"], "text": "Corgi"}
@@ -1859,6 +1888,8 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Cormac"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Cormorant"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Cornelius"}
+{"sources": ["cache-npcs"], "text": "Corporal Breiman"}
+{"sources": ["cache-npcs"], "text": "Corporal Campter"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Corporeal Beast"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Corporeal Critter"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Corpse"}
@@ -1899,7 +1930,8 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Cowardly Bandit"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Cozyac"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Crab"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Crafting tutor"}
+{"sources": ["cache-npcs"], "text": "Crab Minion"}
+{"sources": ["npc-actions", "npc-names"], "text": "Crafting tutor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Crate"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Crate goblin"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Crawling Hand"}
@@ -2159,6 +2191,8 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Dagannoth mother"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Dagannoth mother (hard)"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Dagannoth spawn"}
+{"sources": ["cache-npcs"], "text": "Dagon'hai Elder"}
+{"sources": ["cache-npcs"], "text": "Dagon'hai Monk"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dakh'thoulan Aegis"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dalal"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dalcian Fang (easy)"}
@@ -2205,6 +2239,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Death"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Death spawn"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Death wing"}
+{"sources": ["cache-npcs"], "text": "Death's Delegate"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Deathly mage"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Deathly ranger"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Debra"}
@@ -2248,6 +2283,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Deviant spectre"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Devin Mendelberg"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Dharok the Wretched"}
+{"sources": ["cache-npcs"], "text": "DharokFan"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Diana"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Diango"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Dig Site workman"}
@@ -2263,6 +2299,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Dire gryphon"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Disciple of Iban"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Disciple of Yama"}
+{"sources": ["cache-npcs"], "text": "Dishop Dennis"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dobwinkle"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dock worker"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dockmaster"}
@@ -2271,6 +2308,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dodgy Squire"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dog"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Doll"}
+{"sources": ["cache-npcs"], "text": "Dolly"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Dolphin"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Dolphin calf"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dom"}
@@ -2297,6 +2335,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Doria"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Doric"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Doris"}
+{"sources": ["cache-npcs"], "text": "Dork"}
 {"sources": ["cache-npcs"], "text": "Double Decimation Daryl"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Double agent"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Doug Deeping"}
@@ -2316,6 +2355,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Draul Leptoc"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Draven Quillshade"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Dreadborn Araxyte"}
+{"sources": ["cache-npcs"], "text": "Dreadnoth the Jellied"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Dreven"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Drew"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Drezel"}
@@ -2688,6 +2728,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ethereal Perceptive"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Etz"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Eudav"}
+{"sources": ["cache-npcs"], "text": "Eva Cashien"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Eve"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Evelot"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Evil Bob"}
@@ -2706,6 +2747,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Eyatlalli"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ezco, Teoki of Ranul"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ezekial Lovecraft"}
+{"sources": ["cache-npcs"], "text": "Ezekiel"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "FACTORY MANAGER"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "FACTORY WORKER"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "FADLI"}
@@ -2884,12 +2926,14 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Fake Man"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fallen Man"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Falo the Bard"}
+{"sources": ["cache-npcs"], "text": "Familiar Voice"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fancy Dan"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fanellaman"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Fareed"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Fareed (hard)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Farid Morrisane (ores and bars)"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Farmer"}
+{"sources": ["cache-npcs"], "text": "Farmer Bea"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Farmer Brumty"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Farmer Fromund"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Farmer Gricoller"}
@@ -2918,9 +2962,11 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Fennec fox"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Fennec fox cub"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Fenric Hollowspire"}
+{"sources": ["cache-npcs"], "text": "Feoras"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ferain"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Feral Vampyre"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ferd"}
+{"sources": ["cache-npcs"], "text": "Fermenter of chaos"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fernahei"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Ferocious barbarian spirit"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ferox"}
@@ -2941,6 +2987,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Finduilas"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fingolfin"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fingon"}
+{"sources": ["cache-npcs"], "text": "Finlay"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Finn"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fionella"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fior"}
@@ -2960,7 +3007,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fisherman"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fisherman Frodi"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fishing spot"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fishing tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Fishing tutor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Fishmonger"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Fiyr Shade"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Fiyr Shadow"}
@@ -2974,13 +3021,13 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Flies"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Flight Kilisa"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Flippa"}
-{"sources": ["cache-npcs"], "text": "Floatsam"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Flockleader Geerin"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Floki"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Floopa"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Floria"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Florin"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Flosi Dalksson"}
+{"sources": ["cache-npcs"], "text": "Flotsam"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Flower"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Flower Girl"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Fly trap"}
@@ -3017,6 +3064,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Freidir"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Freja"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Fremennik Warrior"}
+{"sources": ["cache-npcs"], "text": "Fremennik captain"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Fremennik warband archer"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Fremennik warband berserker"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Fremennik warband seer"}
@@ -3333,6 +3381,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Gardener Ghost"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Gardener Gunnhild"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Gardener Jay Jr."}
+{"sources": ["cache-npcs"], "text": "Gardener of Armadyl"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Gargh"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Gargoyle"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Garkor"}
@@ -3363,6 +3412,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "General Hining"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "General Khazard"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "General Kilian"}
+{"sources": ["cache-npcs"], "text": "General Montoya"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "General Salara"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "General Vir"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "General Wartface"}
@@ -3476,6 +3526,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Goblin Cook"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Goblin fish"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Goblin guard"}
+{"sources": ["cache-npcs"], "text": "Goblin meat tenderiser"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Goblin scribe"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Godric"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Golden sheep"}
@@ -3855,6 +3906,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Holthion"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Homunculus"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Honest Jimmy"}
+{"sources": ["cache-npcs"], "text": "Honey Buzzard"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Honour guard"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Hooded Figure"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Hooknosed Jack"}
@@ -3868,6 +3920,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Hordal"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Horned graahk"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Horphis"}
+{"sources": ["cache-npcs"], "text": "Horrifying Creature"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Horvik"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Hosa"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "House"}
@@ -4275,6 +4328,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Joseph"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Joshua"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Jossik"}
+{"sources": ["cache-npcs"], "text": "Joyce"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Juatil"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Jubbly bird"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Jubster"}
@@ -4299,6 +4353,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Justiciar Zachariah"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Justin Servil"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Justine"}
+{"sources": ["cache-npcs"], "text": "Juvenile Snail"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Juvenile custodian stalker"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Jyn"}
 {"sources": ["cache-npcs", "npc-names"], "text": "K'klik"}
@@ -4475,6 +4530,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Karl"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Kasonde"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Kasonde the Craven"}
+{"sources": ["cache-npcs"], "text": "Kasper"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Kaston"}
 {"sources": ["cache-npcs"], "text": "Kate"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Kathy Corkat"}
@@ -4590,6 +4646,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Kuradal"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Kurask"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Kurt"}
+{"sources": ["cache-npcs"], "text": "Kyle"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Kylie Minnow"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "LACEY"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "LADY CARYS HEFIN"}
@@ -5200,6 +5257,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mad skavid"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Madam Sikaro"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Madame Caldarium"}
+{"sources": ["cache-npcs"], "text": "Madeline"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Madison"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Maedhros"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Maeglin"}
@@ -5212,7 +5270,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Magic Instructor"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Magic Mark"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Magic axe"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Magic combat tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Magic combat tutor"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Magma strykewyrm"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Magnus Gram"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Magpie impling"}
@@ -5253,6 +5311,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mariah"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Marika"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Marina Kebbit-Monkfish"}
+{"sources": ["cache-npcs"], "text": "Maris"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Marisi"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Marius"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Marius Giste"}
@@ -5279,7 +5338,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Master Farmer"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Master Navigator"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Master fisher"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Master smithing tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Master smithing tutor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Matilda"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Matthew"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Matthias"}
@@ -5309,7 +5368,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Meiyerditch miner"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mekritus A'hara"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Melana Moonlander"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Melee combat tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Melee combat tutor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Meleti"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Melina"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Melvin"}
@@ -5343,6 +5402,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Middle head"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Midnight"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mihail"}
+{"sources": ["cache-npcs"], "text": "Mikasi"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mike"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Miles"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Milla"}
@@ -5350,6 +5410,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Millie Miller"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Miltog"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Mime"}
+{"sources": ["cache-npcs"], "text": "Mimi"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mimm"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Mind Golem"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Mine Cart"}
@@ -5361,7 +5422,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Miniature chaotic clouds"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Minimus"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mining Instructor"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mining tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Mining tutor"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Minotaur"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Miodvetnir"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Miriam"}
@@ -5385,6 +5446,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Mogre"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mogre Guard"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mogrim"}
+{"sources": ["cache-npcs"], "text": "Moia"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Molanisk"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Moldof"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Mole display"}
@@ -5402,6 +5464,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Monkey guard"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Monkey minder"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Monkey on unicorn"}
+{"sources": ["cache-npcs"], "text": "Monlum"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Monstrous Basilisk"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Monstrous basilisk"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Moonlight Cockatrice"}
@@ -5451,6 +5514,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mr. Mordaut"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ms. Hynn Terprett"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Mubariz"}
+{"sources": ["cache-npcs"], "text": "Mudfoot"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Mudskipper"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Mugger"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Mummy"}
@@ -5770,6 +5834,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Observatory assistant"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Observatory professor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ocean Man"}
+{"sources": ["cache-npcs"], "text": "Ocellus"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Ocelot"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Ocelot kitten"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Ocga"}
@@ -5822,6 +5887,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Orca"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ordan"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Oriana"}
+{"sources": ["cache-npcs"], "text": "Orion"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Ork"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Orlando Smith"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Oronwen"}
@@ -6143,7 +6209,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Pox"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Prael bat"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Praistan Ebola"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Prayer tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Prayer tutor"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Praying mantis"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Preacher"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Prescott"}
@@ -6437,7 +6503,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ranael"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Ranalph Devere"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Randivor"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ranged combat tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Ranged combat tutor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ranger"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ranger (medium)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ranging Guild Doorman"}
@@ -6493,6 +6559,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Rebel Scout"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Rebel Warrior"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Receptionist"}
+{"sources": ["cache-npcs"], "text": "Record Keeper"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Recruiter"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Red"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Red Axe Cat"}
@@ -6513,6 +6580,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Reese"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Reeso"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ref"}
+{"sources": ["cache-npcs"], "text": "Reflection"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Refugee"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Regath"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Regent"}
@@ -6596,6 +6664,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Rohak"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Rokuh"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Rolad"}
+{"sources": ["cache-npcs"], "text": "Roland"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Rolayne Twickit (hard)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Romeo"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Rometti"}
@@ -6633,6 +6702,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Ruptura Araxyte"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Rusty"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Rusty chest"}
+{"sources": ["cache-npcs"], "text": "Ræun"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "SABA"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "SABEIL"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "SABOTEUR"}
@@ -7055,6 +7125,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Sandy rocks"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sanfew"}
 {"sources": ["cache-npcs", "monsters", "npc-names"], "text": "Sanguidae"}
+{"sources": ["cache-npcs"], "text": "Sani"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sani Piliu"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Saniboch"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Santa Claus"}
@@ -7130,6 +7201,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sergeant"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sergeant Damien"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sergeant Grimspike"}
+{"sources": ["cache-npcs"], "text": "Sergeant Hudson"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sergeant Mossfists"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sergeant Raymond"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sergeant Ricardo"}
@@ -7243,6 +7315,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sir Kuam Ferentse"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sir Lancelot"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sir Leye"}
+{"sources": ["cache-npcs"], "text": "Sir Loin"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sir Lucan"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sir Mordred"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sir Palomedes"}
@@ -7271,15 +7344,19 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Sithaph"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Sithik Ints"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Skavid"}
+{"sources": ["cache-npcs"], "text": "Skeletal Hand"}
+{"sources": ["cache-npcs"], "text": "Skeletal Horror"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeletal Mystic"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeletal Wyvern"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeletal miner"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton Champion"}
+{"sources": ["cache-npcs"], "text": "Skeleton Fremennik"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton Hellhound"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton Hellhound (hard)"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton Mage"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton brute"}
+{"sources": ["cache-npcs"], "text": "Skeleton captain"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton fremennik"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton heavy"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Skeleton hero"}
@@ -7324,7 +7401,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Smellytoes"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Smiddi Ryak (hard)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Smith"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Smithing apprentice"}
+{"sources": ["npc-actions", "npc-names"], "text": "Smithing apprentice"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Smoggy"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Smoke Devil"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Smoke devil"}
@@ -7338,6 +7415,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Snake spirit"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Snakeling"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Sneaky undead fowl"}
+{"sources": ["cache-npcs"], "text": "SnelmLover500"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Snothead"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Snow"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Snowflake"}
@@ -7364,6 +7442,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sorin"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Sorrn"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sotetseg"}
+{"sources": ["cache-npcs"], "text": "Soul chains"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Soulless"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Soup"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Sourhog"}
@@ -7380,6 +7459,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Spice Merchant"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Spice seller"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Spider"}
+{"sources": ["cache-npcs"], "text": "Spider Minion"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Spidey dog"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Spidine"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Spike"}
@@ -7498,6 +7578,10 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Swampy log"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Swan"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Swarm"}
+{"sources": ["cache-npcs"], "text": "Swarm of killer wasps"}
+{"sources": ["cache-npcs"], "text": "Swarm of killer wasps (furious)"}
+{"sources": ["cache-npcs"], "text": "Swarm of wasps"}
+{"sources": ["cache-npcs"], "text": "Swarm of wasps (furious)"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Sweeper"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Swensen the Navigator"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Swordchick"}
@@ -7749,6 +7833,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Tanglefoot"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Tanglefoot (hard)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Tangleroot"}
+{"sources": ["cache-npcs"], "text": "TankTester"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Tanner"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Tanya"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Tapir"}
@@ -7784,6 +7869,7 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Tekton (enraged)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Telekinetic Guardian"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Temple Guardian"}
+{"sources": ["cache-npcs"], "text": "Temple Knight"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Temple Spider"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Tempoross"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Tenoch"}
@@ -7834,6 +7920,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "The Queen of Thieves"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "The Sage"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "The Shaikahan"}
+{"sources": ["cache-npcs"], "text": "The Smorks"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "The Untouchable"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "The Untouchable (hard)"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "The Whisperer"}
@@ -8075,10 +8162,11 @@
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Undead Lumberjack"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Undead Mage"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Undead Zealot"}
+{"sources": ["cache-npcs"], "text": "Undead binder"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Undead chicken"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Undead cow"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Undead one"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Undead tree"}
+{"sources": ["npc-actions", "npc-names"], "text": "Undead tree"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Undor"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Unferth"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Ungadulu"}
@@ -8095,6 +8183,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ur-tag"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ur-vass"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Ur-zek"}
+{"sources": ["cache-npcs"], "text": "UrSpadeIsMine"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Urbi"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Uri"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Urium Shade"}
@@ -8263,8 +8352,11 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Vlad Diaemus"}
 {"sources": ["npc-actions"], "text": "Vladimir"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Voice of Yama"}
+{"sources": ["cache-npcs"], "text": "Void Augmenter"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Void Flare"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Void Knight"}
+{"sources": ["cache-npcs"], "text": "Void Rift"}
+{"sources": ["cache-npcs"], "text": "Void Siphon"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Volatile Baboon"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Volf Olafson"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Von van Von"}
@@ -8429,6 +8521,7 @@
 {"sources": ["cache-npcs", "npc-names"], "text": "Wild broav"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Wild dog"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Wild kebbit"}
+{"sources": ["cache-npcs"], "text": "Wilfred"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Will"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Will o' the wisp"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "William"}
@@ -8472,6 +8565,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Wizard Persten"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Wizard Sinina"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Wizard Traiborn"}
+{"sources": ["cache-npcs"], "text": "Wizard apprentice"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Wizguard"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Wolf"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Wolfbone"}
@@ -8479,7 +8573,7 @@
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Woman-at-arms (hard)"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Wood Dryad"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Woodcutting Leprechaun"}
-{"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Woodsman tutor"}
+{"sources": ["npc-actions", "npc-names"], "text": "Woodsman tutor"}
 {"sources": ["cache-npcs", "npc-names"], "text": "Woofson"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Worker"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Workman"}
@@ -8499,7 +8593,9 @@
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "XARPUS"}
 {"sources": ["local:dk/dk_npc", "local:exampleFiles/example_npc"], "text": "XORRAH QUO SIHAR"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Xamphur"}
+{"sources": ["cache-npcs"], "text": "Xari"}
 {"sources": ["cache-npcs", "monsters", "npc-actions", "npc-names"], "text": "Xarpus"}
+{"sources": ["cache-npcs"], "text": "Xarth"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Xilo"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Xochitl"}
 {"sources": ["cache-npcs", "npc-actions", "npc-names"], "text": "Xocotla"}

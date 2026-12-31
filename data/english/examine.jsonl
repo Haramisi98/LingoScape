@@ -355,6 +355,7 @@
 {"sources": ["cache-items", "items"], "text": "A Faladian Knight's sword."}
 {"sources": ["cache-items", "items"], "text": "A Fez hat. Juss like that."}
 {"sources": ["cache-items", "items"], "text": "A Fremennik song."}
+{"sources": ["cache-items"], "text": "A Gatestone."}
 {"sources": ["cache-items", "items"], "text": "A Ghost Buster 500 loaded with a black destabiliser."}
 {"sources": ["cache-items", "items"], "text": "A Ghost Buster 500 loaded with a blue destabiliser."}
 {"sources": ["cache-items", "items"], "text": "A Ghost Buster 500 loaded with a green destabiliser."}
@@ -400,7 +401,7 @@
 {"sources": ["items"], "text": "A Mithril trophy for competing in Leagues VI - Demonic Pacts."}
 {"sources": ["cache-items", "items"], "text": "A Moonclan staff."}
 {"sources": ["cache-items", "items"], "text": "A Mort Myre mushroom-muncher."}
-{"sources": ["cache-items", "items"], "text": "A Moss Giant's bone"}
+{"sources": ["items"], "text": "A Moss Giant's bone"}
 {"sources": ["monsters"], "text": "A Mourner, or plague healer."}
 {"sources": ["cache-items", "items"], "text": "A Penance Fighter hat."}
 {"sources": ["cache-items", "items"], "text": "A Penance Fighter torso armour."}
@@ -545,6 +546,7 @@
 {"sources": ["cache-items"], "text": "A basic oak wardrobe."}
 {"sources": ["cache-items", "items"], "text": "A basic staff of corrupted crystal."}
 {"sources": ["cache-items", "items"], "text": "A basic staff of crystal."}
+{"sources": ["cache-items"], "text": "A basic training shortsword."}
 {"sources": ["cache-items"], "text": "A basic wooden bookcase."}
 {"sources": ["cache-items"], "text": "A basic wooden cabinet."}
 {"sources": ["cache-items"], "text": "A basic wooden chair."}
@@ -661,6 +663,7 @@
 {"sources": ["cache-items", "items"], "text": "A block of tofu."}
 {"sources": ["cache-items", "items"], "text": "A blood coated knife found at the home of Councillor Hughes."}
 {"sources": ["monsters"], "text": "A blood coloured blamish snail, these types are said to spit acid."}
+{"sources": ["cache-items"], "text": "A blood-covered knife found in the butcher's home in Land's End."}
 {"sources": ["monsters"], "text": "A blood-drinking denizen of the Abyss."}
 {"sources": ["cache-items", "items"], "text": "A blood-filled essence with magical properties."}
 {"sources": ["cache-items", "items"], "text": "A blood-stained knife."}
@@ -792,6 +795,7 @@
 {"sources": ["cache-items", "items"], "text": "A box full of chocolate strawberries."}
 {"sources": ["cache-items", "items"], "text": "A box full of painted baubles. Give to a Pixie or use to decorate a tree."}
 {"sources": ["cache-items", "items"], "text": "A box full of puppets. Bring to the Taverley members gate."}
+{"sources": ["cache-items"], "text": "A box full of stinging insects."}
 {"sources": ["cache-items", "items"], "text": "A box full of stolen Etceterian items."}
 {"sources": ["cache-items", "items"], "text": "A box of Hunter goodies."}
 {"sources": ["cache-items", "items"], "text": "A box of bandages for healing."}
@@ -1335,6 +1339,7 @@
 {"sources": ["cache-items", "items"], "text": "A celebration of 4 great years."}
 {"sources": ["cache-items", "items"], "text": "A ceremonial mask dedicated to an ancient god."}
 {"sources": ["cache-items", "items"], "text": "A ceremonial wooden mask."}
+{"sources": ["cache-items"], "text": "A certificate found in Betty's uncle's home near Hosidius."}
 {"sources": ["cache-items", "items"], "text": "A chainskirt of great craftsmanship."}
 {"sources": ["cache-items", "items"], "text": "A change of address form."}
 {"sources": ["monsters"], "text": "A chaotic death spawn."}
@@ -1461,6 +1466,7 @@
 {"sources": ["cache-items", "items"], "text": "A collection of decoder strips."}
 {"sources": ["cache-items", "items"], "text": "A collection of folklore."}
 {"sources": ["cache-items", "items"], "text": "A collection of hunter reports regarding the Auburn Valley."}
+{"sources": ["cache-items"], "text": "A collection of manuscripts used by Guthixian archivists for convenient travel."}
 {"sources": ["cache-items", "items"], "text": "A collection of missing pages from Rolad's book!"}
 {"sources": ["cache-items", "items"], "text": "A collection of notes regarding pressure."}
 {"sources": ["cache-items", "items"], "text": "A collection of research notes, found in Movario's bed chest."}
@@ -1513,6 +1519,7 @@
 {"sources": ["cache-items", "items"], "text": "A corrupted crystal enchanted to return the user to the start of the Gauntlet."}
 {"sources": ["cache-items", "items"], "text": "A corrupted crystalline sceptre with some magical properties."}
 {"sources": ["cache-items", "items"], "text": "A cosy piece of Oldschool memorabilia!"}
+{"sources": ["cache-items"], "text": "A cosy pyjama top."}
 {"sources": ["cache-items", "items"], "text": "A cotton plant seed - plant in a hops patch."}
 {"sources": ["cache-items", "items"], "text": "A coupon for an advert in the Varrock Herald."}
 {"sources": ["monsters"], "text": "A cow by any other name would smell as sweet."}
@@ -1578,6 +1585,7 @@
 {"sources": ["cache-items", "items"], "text": "A cute angel."}
 {"sources": ["cache-items", "monsters"], "text": "A cute bunny rabbit."}
 {"sources": ["cache-items", "items"], "text": "A cutting from a budding branch."}
+{"sources": ["cache-items"], "text": "A cutting from an old newspaper found in Betty's home in Land's End."}
 {"sources": ["cache-items", "items"], "text": "A cyan crystal that's meant to power the Watchtower in Yanille."}
 {"sources": ["cache-items", "items"], "text": "A cyan crystal."}
 {"sources": ["cache-items", "items"], "text": "A daily journal."}
@@ -1634,10 +1642,12 @@
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with a black tip."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with a bronze tip."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with a dragon tip."}
+{"sources": ["cache-items"], "text": "A deadly throwing dart with a killer wasp stinger tip. Bea will trade these for supplies."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with a mithril tip."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with a poisoned tip."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with a rune tip."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with a steel tip."}
+{"sources": ["cache-items"], "text": "A deadly throwing dart with a wasp stinger tip. Bea will trade these for supplies."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with an adamant tip."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with an amethyst tip."}
 {"sources": ["cache-items", "items"], "text": "A deadly throwing dart with an iron tip."}
@@ -1646,6 +1656,7 @@
 {"sources": ["cache-items", "items"], "text": "A deadly-looking dart tip made of amethyst - needs feathers for flight."}
 {"sources": ["cache-items", "items"], "text": "A deadly-looking dart tip made of runite - needs feathers for flight."}
 {"sources": ["cache-items", "items"], "text": "A deadly-looking dart tip made of steel - needs feathers for flight."}
+{"sources": ["cache-items"], "text": "A decapitated head found at Betty's uncle's home near Hosidius."}
 {"sources": ["cache-items", "items"], "text": "A decapitated, sand covered head."}
 {"sources": ["cache-items", "items"], "text": "A decent enough weapon gone rusty."}
 {"sources": ["cache-items", "items"], "text": "A decent-enough weapon gone rusty."}
@@ -1697,6 +1708,7 @@
 {"sources": ["cache-items", "items"], "text": "A design for something called an Anima Portal."}
 {"sources": ["cache-items", "items"], "text": "A desirable residence for discerning, undead chickens."}
 {"sources": ["cache-items", "items"], "text": "A device for firing dye."}
+{"sources": ["cache-items"], "text": "A dew-soaked branch. The dew might be useful."}
 {"sources": ["cache-items", "items"], "text": "A diamond sickle with a blade of silver and blisterwood."}
 {"sources": ["cache-items", "items"], "text": "A diamond topped cane."}
 {"sources": ["cache-items", "items"], "text": "A diamond trophy to show your speedrunning prowess."}
@@ -1757,8 +1769,10 @@
 {"sources": ["monsters"], "text": "A dwarven worker."}
 {"sources": ["cache-items", "items"], "text": "A dwellberry bush seed - plant in a bush patch."}
 {"sources": ["cache-items", "items"], "text": "A dye which can be used to recolour a piece of graceful clothing."}
+{"sources": ["cache-items"], "text": "A dying man's last words."}
 {"sources": ["cache-items", "items"], "text": "A evil pendant... Always watching."}
 {"sources": ["cache-items", "items"], "text": "A fabled ring that improves the wearer's skill with a bow..."}
+{"sources": ["cache-items"], "text": "A fabric that can be used to change the design of your sails."}
 {"sources": ["cache-items", "items"], "text": "A fabulously ancient gnarled staff as used by the druids of old."}
 {"sources": ["cache-items", "items"], "text": "A fabulously ancient vine cloak as worn by the druids of old."}
 {"sources": ["cache-items", "items"], "text": "A fabulously ancient woven robe as worn by the druids of old."}
@@ -1813,6 +1827,7 @@
 {"sources": ["cache-items", "items"], "text": "A finely balanced throwing knife."}
 {"sources": ["cache-items", "items"], "text": "A finely crafted pair of boots."}
 {"sources": ["cache-items", "items"], "text": "A finely crafted pair of gloves, infused with magic power."}
+{"sources": ["cache-items"], "text": "A finely crafted rondache shield."}
 {"sources": ["cache-items", "items"], "text": "A finely crafted string for a custom bow."}
 {"sources": ["monsters"], "text": "A fire elemental."}
 {"sources": ["cache-items", "items"], "text": "A fire rune empowered by the sun."}
@@ -1907,6 +1922,7 @@
 {"sources": ["cache-items", "items"], "text": "A fuse."}
 {"sources": ["cache-items", "items"], "text": "A fused barrel full of fire oil."}
 {"sources": ["cache-items", "items"], "text": "A garden statue of a woodland spirit."}
+{"sources": ["cache-items"], "text": "A gelatinous nightmare that will dissolve anyone or anything that stands in its way."}
 {"sources": ["monsters"], "text": "A generic evil henchman."}
 {"sources": ["cache-items"], "text": "A gentle giant."}
 {"sources": ["cache-items", "items"], "text": "A ghastly weapon with evil origins combined with a holy light."}
@@ -2141,6 +2157,7 @@
 {"sources": ["monsters"], "text": "A huge brutish gorilla armoured with dangerous looking vambraces."}
 {"sources": ["cache-items", "items"], "text": "A huge coin bag for completing a port task."}
 {"sources": ["monsters"], "text": "A huge demonic being of fire."}
+{"sources": ["cache-items"], "text": "A huge mace on a writhing vine."}
 {"sources": ["monsters"], "text": "A huge mouse. It looks hungry..."}
 {"sources": ["monsters"], "text": "A huge nail beast. Its nails appear very sharp."}
 {"sources": ["cache-items", "items"], "text": "A huge reward bag for completing a port task at Aldarin."}
@@ -2292,6 +2309,7 @@
 {"sources": ["cache-items", "items"], "text": "A key with a symbol of House Myrmel on it."}
 {"sources": ["cache-items", "items"], "text": "A key with a symbol of House Shadum on it."}
 {"sources": ["cache-items", "items"], "text": "A key with a symbol of House Vitur on it."}
+{"sources": ["cache-items"], "text": "A key-like object made of stone and vines found within the Fractured Archive. What does it open?"}
 {"sources": ["cache-items", "items"], "text": "A kilt worn by the mightiest of Fremennik warriors."}
 {"sources": ["cache-items", "items"], "text": "A kit that can be used on void armour to theme it to Leagues III - Shattered Relics."}
 {"sources": ["cache-items", "items"], "text": "A kit that can be used to apply a Leagues III - Shattered Relics theme to a blue Mystic robe piece."}
@@ -2423,13 +2441,17 @@
 {"sources": ["cache-items", "items"], "text": "A length of celastrus wood, ready for fletching."}
 {"sources": ["cache-items", "items"], "text": "A length of garden cane."}
 {"sources": ["cache-items", "items"], "text": "A less giant sac of red spider eggs, hopefully none of them hatch!"}
-{"sources": ["cache-items", "items"], "text": "A less-than razor sharp sword."}
+{"sources": ["cache-items"], "text": "A less-than razor sharp shortsword."}
+{"sources": ["items"], "text": "A less-than razor sharp sword."}
 {"sources": ["cache-items", "items"], "text": "A less-than strong shield."}
 {"sources": ["cache-items", "items"], "text": "A letter about something called Twilight's Promise."}
 {"sources": ["cache-items", "items"], "text": "A letter addressed to Elstan of Falador."}
 {"sources": ["cache-items", "items"], "text": "A letter for King Lathas from Lord Iorwerth."}
+{"sources": ["cache-items"], "text": "A letter found in the mouth of Betty's uncle near Hosidius."}
+{"sources": ["cache-items"], "text": "A letter found on the body of Betty's father in Land's End."}
 {"sources": ["cache-items", "items"], "text": "A letter from Councillor Hughes."}
 {"sources": ["cache-items", "items"], "text": "A letter from Lord Hosidius to the Council of Elders."}
+{"sources": ["cache-items"], "text": "A letter from Santa."}
 {"sources": ["cache-items", "items"], "text": "A letter in a strange language."}
 {"sources": ["cache-items", "items"], "text": "A letter inviting me to use the private dig shafts."}
 {"sources": ["cache-items", "items"], "text": "A letter of recommendation."}
@@ -2478,6 +2500,7 @@
 {"sources": ["cache-items", "items"], "text": "A little heap of flour."}
 {"sources": ["cache-items", "items"], "text": "A little heap of salt."}
 {"sources": ["cache-items", "items"], "text": "A little more smelly than usual."}
+{"sources": ["cache-items"], "text": "A little salty, but readable."}
 {"sources": ["cache-items", "items"], "text": "A little snowball."}
 {"sources": ["monsters"], "text": "A little too scary to be man's best friend."}
 {"sources": ["cache-items", "items"], "text": "A little too small to stuff full of tar."}
@@ -2687,6 +2710,7 @@
 {"sources": ["cache-items", "items"], "text": "A message from Elias White."}
 {"sources": ["cache-items", "items"], "text": "A message from Juliet to Romeo."}
 {"sources": ["cache-items", "items"], "text": "A message from Maisa."}
+{"sources": ["cache-items"], "text": "A message from the Alliance."}
 {"sources": ["monsters"], "text": "A messy bird."}
 {"sources": ["cache-items", "items"], "text": "A metal railing replacement."}
 {"sources": ["cache-items", "items"], "text": "A metal sigil in the shape of a K."}
@@ -2788,6 +2812,10 @@
 {"sources": ["cache-items", "items"], "text": "A mysterious artifact of ancient times, precious to emblem traders."}
 {"sources": ["cache-items", "items"], "text": "A mysterious artifact of ancient times, very precious to emblem traders."}
 {"sources": ["cache-items", "items"], "text": "A mysterious crystal banner."}
+{"sources": ["cache-items"], "text": "A mysterious fragment, infused with the power of air."}
+{"sources": ["cache-items"], "text": "A mysterious fragment, infused with the power of earth."}
+{"sources": ["cache-items"], "text": "A mysterious fragment, infused with the power of fire."}
+{"sources": ["cache-items"], "text": "A mysterious fragment, infused with the power of water."}
 {"sources": ["cache-items", "items"], "text": "A mysterious frozen key."}
 {"sources": ["cache-items", "items"], "text": "A mysterious icon of ancient origin."}
 {"sources": ["cache-items", "items"], "text": "A mysterious icon that's covered in dirt."}
@@ -2856,6 +2884,7 @@
 {"sources": ["cache-items", "items"], "text": "A nice easter hat."}
 {"sources": ["cache-items", "items"], "text": "A nice fresh egg."}
 {"sources": ["cache-items", "items"], "text": "A nice hat from a cracker."}
+{"sources": ["cache-items"], "text": "A nice pot of bony vinegar."}
 {"sources": ["cache-items", "items"], "text": "A nice silver hat commemorating 10 years of Oldschool!"}
 {"sources": ["cache-items", "items"], "text": "A nice sturdy bow made out of Maple."}
 {"sources": ["cache-items", "items"], "text": "A nice sturdy bow made out of oak."}
@@ -2882,10 +2911,12 @@
 {"sources": ["cache-items", "items"], "text": "A note about a protest."}
 {"sources": ["cache-items", "items"], "text": "A note about item requisitions."}
 {"sources": ["cache-items", "items"], "text": "A note about refugees."}
+{"sources": ["cache-items"], "text": "A note defining the ownership of the treasure."}
 {"sources": ["cache-items", "items"], "text": "A note found in the Mayor's bedroom mentioning the word 'Fibonacci'."}
 {"sources": ["cache-items", "items"], "text": "A note from Death detailing the ghost sightings."}
 {"sources": ["cache-items", "items"], "text": "A note from Rose."}
 {"sources": ["cache-items", "items"], "text": "A note from Traiborn."}
+{"sources": ["cache-items"], "text": "A note from the Alliance detailing your progress so far."}
 {"sources": ["cache-items", "items"], "text": "A note lost to time, yet not quite lost to fire."}
 {"sources": ["cache-items", "items"], "text": "A note scrawled in the ancient Gnome language, half of it has been destroyed."}
 {"sources": ["cache-items", "items"], "text": "A note that may be exchanged at a bank for a Looting Bag."}
@@ -3066,6 +3097,7 @@
 {"sources": ["cache-items", "items"], "text": "A pile of Willow tree leaves."}
 {"sources": ["cache-items", "items"], "text": "A pile of Yew tree leaves."}
 {"sources": ["cache-items", "items"], "text": "A pile of Zombie Ogre bones."}
+{"sources": ["cache-items"], "text": "A pile of fresh leaves. A snail's favourite treat!"}
 {"sources": ["cache-items", "items"], "text": "A pile of gout tubers suitable for use in mountainous terrain."}
 {"sources": ["cache-items", "items"], "text": "A pile of ground sulphur."}
 {"sources": ["cache-items", "items"], "text": "A pile of leaves."}
@@ -3074,6 +3106,7 @@
 {"sources": ["cache-items", "items"], "text": "A pineapple plant seed has been sown in this plant pot."}
 {"sources": ["cache-items", "items"], "text": "A pink orchid seed."}
 {"sources": ["cache-items", "items"], "text": "A pink rosebush seed."}
+{"sources": ["cache-items"], "text": "A pink snail shell helmet."}
 {"sources": ["cache-items", "items"], "text": "A pint of bluish beer."}
 {"sources": ["cache-items", "items"], "text": "A pint of thick dark beer."}
 {"sources": ["cache-items", "items"], "text": "A pint-sized bringer of existence."}
@@ -3307,6 +3340,7 @@
 {"sources": ["cache-items", "items"], "text": "A powerful weapon forged from the wreckage of an airship."}
 {"sources": ["monsters"], "text": "A practicer of dark arts."}
 {"sources": ["monsters"], "text": "A practitioner of tiger style."}
+{"sources": ["cache-items"], "text": "A prayer to Brassica Prime that humbly requests that your crops will grow faster."}
 {"sources": ["cache-items", "items"], "text": "A precisely carved weapon to be used at a precise time."}
 {"sources": ["monsters"], "text": "A predator of the sea."}
 {"sources": ["cache-items", "items"], "text": "A premade Blurberry Special"}
@@ -3327,9 +3361,12 @@
 {"sources": ["cache-items", "items"], "text": "A present. Looks like it can be delivered somewhere."}
 {"sources": ["cache-items", "items"], "text": "A prestigious artifact."}
 {"sources": ["cache-items", "items"], "text": "A pretty gem."}
+{"sources": ["cache-items"], "text": "A pretty kiteshield."}
 {"sources": ["cache-items"], "text": "A pretty piece of coral with magical properties."}
 {"sources": ["cache-items"], "text": "A pretty plant."}
 {"sources": ["cache-items", "items"], "text": "A pretty shell."}
+{"sources": ["cache-items"], "text": "A pretty shortbow."}
+{"sources": ["cache-items"], "text": "A pretty shortsword."}
 {"sources": ["cache-items"], "text": "A priceless artifact from Varlamore."}
 {"sources": ["cache-items", "items"], "text": "A primed elemental ingot."}
 {"sources": ["monsters"], "text": "A prison guard."}
@@ -3412,6 +3449,7 @@
 {"sources": ["cache-items", "items"], "text": "A razor sharp rapier, smeared with vampyric blood."}
 {"sources": ["cache-items", "items"], "text": "A razor sharp ring of obsidian."}
 {"sources": ["cache-items", "items"], "text": "A razor sharp ring."}
+{"sources": ["cache-items"], "text": "A razor sharp shortsword."}
 {"sources": ["cache-items", "items"], "text": "A razor sharp sword of obsidian."}
 {"sources": ["cache-items", "items"], "text": "A razor sharp sword."}
 {"sources": ["cache-items", "items"], "text": "A razor sharp throwing axe."}
@@ -3475,6 +3513,7 @@
 {"sources": ["cache-items", "items"], "text": "A replica tinderbox made of solid gold."}
 {"sources": ["cache-items", "items"], "text": "A resilient set of leg armour with a little protection from corrupted creatures."}
 {"sources": ["cache-items", "items"], "text": "A resilient set of leg armour with a little protection from crystalline creatures."}
+{"sources": ["cache-items"], "text": "A restorative root from the Archive."}
 {"sources": ["cache-items", "items"], "text": "A reversible jumper knitted lovingly by Iffie."}
 {"sources": ["cache-items", "items"], "text": "A rich and bold Darkfrost White that's considered by some to be sacred."}
 {"sources": ["cache-items", "items"], "text": "A richly flavoured Easter egg"}
@@ -3539,6 +3578,7 @@
 {"sources": ["cache-items", "items"], "text": "A sack for storing grimy herbs."}
 {"sources": ["cache-items", "items"], "text": "A sack full of grain."}
 {"sources": ["cache-items", "items"], "text": "A sack of quetzal feed."}
+{"sources": ["cache-items"], "text": "A sack of supplies for helping Bea on her farm."}
 {"sources": ["cache-items", "items"], "text": "A sack with no cows in it."}
 {"sources": ["cache-items", "items"], "text": "A sacred staff imbued with the might of Saradomin to smite his foes."}
 {"sources": ["cache-items", "items"], "text": "A sacred staff imbued with the might of Saradomin to smite his foes. It is currently uncharged."}
@@ -3820,6 +3860,7 @@
 {"sources": ["cache-items", "items"], "text": "A sign of the Devourer."}
 {"sources": ["cache-items", "items"], "text": "A sign of your grace and loyalty."}
 {"sources": ["cache-items", "items"], "text": "A sign of your grace and unity."}
+{"sources": ["cache-items"], "text": "A sign of your grace in the frigid north."}
 {"sources": ["cache-items", "items"], "text": "A sign of your grace under fire."}
 {"sources": ["cache-items", "items"], "text": "A sign of your grace while trailblazing."}
 {"sources": ["cache-items", "items"], "text": "A sign of your grace."}
@@ -4511,6 +4552,7 @@
 {"sources": ["cache-items", "items"], "text": "A tropicana pizza."}
 {"sources": ["monsters"], "text": "A true servant of Bandos."}
 {"sources": ["cache-items", "items"], "text": "A truly fearsome weapon."}
+{"sources": ["cache-items"], "text": "A tube of wrapping paper, ready to bonk unsuspecting foes."}
 {"sources": ["cache-items", "items"], "text": "A tuft of chinchompa fur."}
 {"sources": ["cache-items", "items"], "text": "A tuft of chinchompa fur... but red."}
 {"sources": ["cache-items", "items"], "text": "A two handed sword with gold plate."}
@@ -4523,6 +4565,7 @@
 {"sources": ["cache-items", "items"], "text": "A typical garden brush."}
 {"sources": ["monsters"], "text": "A unicorn with a blackened heart."}
 {"sources": ["cache-items", "items"], "text": "A used druidic spell given to you freely by the spirit of Filliman Tarlock."}
+{"sources": ["cache-items"], "text": "A useful amulet for a ranger."}
 {"sources": ["cache-items", "items"], "text": "A useful compass for those in search of treasure."}
 {"sources": ["cache-items", "items"], "text": "A useful hearing aid."}
 {"sources": ["cache-items", "items"], "text": "A useful herb."}
@@ -4978,6 +5021,7 @@
 {"sources": ["cache-items", "items"], "text": "Almost invisible in the snow."}
 {"sources": ["cache-items", "items"], "text": "Alry might be interested in trading for this."}
 {"sources": ["cache-items", "items"], "text": "Also known as Deadly Nightshade - plant in a belladonna patch."}
+{"sources": ["cache-items"], "text": "Also known as a brussels scout."}
 {"sources": ["cache-items", "items"], "text": "Alternating combat styles will increase your rampage count, up to a maximum of 2. Consecutive attacks with the same style will reset the counter. Each rampage count increases your damage and accuracy by 7%. Your rampage count will reset after not attacking for 6 seconds. This sigil does not stack with the Sigil of Aggression."}
 {"sources": ["cache-items", "items"], "text": "Aluft Gianne's favorite dishes."}
 {"sources": ["monsters"], "text": "Am I losing my marbles?"}
@@ -5026,7 +5070,8 @@
 {"sources": ["items"], "text": "An Iron trophy for competing in Leagues VI - Demonic Pacts."}
 {"sources": ["cache-items", "items"], "text": "An absolutely clear spirit."}
 {"sources": ["cache-items", "items"], "text": "An abyssal extract amplifying the creation of air, water, earth, fire, mind and body runes."}
-{"sources": ["cache-items", "items"], "text": "An abyssal extract amplifying the creation of blood, soul and wrath runes."}
+{"sources": ["items"], "text": "An abyssal extract amplifying the creation of blood, soul and wrath runes."}
+{"sources": ["cache-items"], "text": "An abyssal extract amplifying the creation of blood, soul, wrath and aether runes."}
 {"sources": ["cache-items", "items"], "text": "An abyssal extract amplifying the creation of chaos, cosmic and combination runes."}
 {"sources": ["cache-items", "items"], "text": "An abyssal extract amplifying the creation of nature, law, astral and death runes."}
 {"sources": ["cache-items", "items"], "text": "An abyssal rift guardian."}
@@ -5493,6 +5538,7 @@
 {"sources": ["cache-items", "items"], "text": "An origami balloon."}
 {"sources": ["cache-items", "items"], "text": "An original work rota."}
 {"sources": ["cache-items", "items"], "text": "An ornament kit which can be used to recolour a piece of graceful clothing."}
+{"sources": ["cache-items"], "text": "An ornament kit which can be used to redesign a piece of graceful clothing."}
 {"sources": ["cache-items", "items"], "text": "An ornamental kit for the Dwarf multicannon in the style of Leagues III - Shattered Relics."}
 {"sources": ["cache-items", "items"], "text": "An ornamented, beautiful, heavy sword."}
 {"sources": ["cache-items", "items"], "text": "An ornamented, brutally heavy sword."}
@@ -5607,6 +5653,7 @@
 {"sources": ["cache-items", "items"], "text": "Ancient blessed dragonhide coif."}
 {"sources": ["cache-items", "items"], "text": "Ancient blessed dragonhide vambraces."}
 {"sources": ["cache-items", "items"], "text": "Ancient blessed wooden shield covered in dragon leather."}
+{"sources": ["cache-items"], "text": "Ancient crossbows formed of powerful crystal."}
 {"sources": ["cache-items", "items"], "text": "Ancient energy that has been fused with the symbol of a berserker."}
 {"sources": ["cache-items", "items"], "text": "Ancient energy that has been fused with the symbol of a seer."}
 {"sources": ["cache-items", "items"], "text": "Ancient energy that has been fused with the symbol of a warrior."}
@@ -5648,6 +5695,7 @@
 {"sources": ["cache-items", "items"], "text": "Apricot cream pie."}
 {"sources": ["cache-items"], "text": "Archery target"}
 {"sources": ["cache-items", "items"], "text": "Arctic pine logs prepared with sacred oil for a funeral pyre."}
+{"sources": ["cache-items"], "text": "Arctic pine shaped into an image of the hero V."}
 {"sources": ["cache-items"], "text": "Ardent Ocean"}
 {"sources": ["cache-items"], "text": "Ardougne"}
 {"sources": ["cache-items", "items"], "text": "Are these explosive?"}
@@ -5746,11 +5794,12 @@
 {"sources": ["cache-items"], "text": "Banner easel"}
 {"sources": ["cache-items", "items"], "text": "Bark from a hollow tree."}
 {"sources": ["cache-items", "items"], "text": "Barrows weapons get 40% more accuracy. Barrows gear never degrades, except upon death or after dropping the item. Barrows gear gains the effects of the amulet of the damned."}
+{"sources": ["cache-items"], "text": "Based on text inscribed upon it, it presumably belonged to someone called Bran."}
 {"sources": ["cache-items", "items"], "text": "Basic but brutal!"}
 {"sources": ["cache-items"], "text": "Basic jewellery box"}
 {"sources": ["cache-items"], "text": "Basic oak drawer."}
 {"sources": ["cache-items"], "text": "Basic oak shelves."}
-{"sources": ["cache-items", "items"], "text": "Basic training sword."}
+{"sources": ["items"], "text": "Basic training sword."}
 {"sources": ["cache-items"], "text": "Basic wooden bed."}
 {"sources": ["cache-items"], "text": "Basic wooden drawer."}
 {"sources": ["cache-items"], "text": "Basic wooden shelves."}
@@ -5764,6 +5813,7 @@
 {"sources": ["cache-items"], "text": "Bedroom"}
 {"sources": ["monsters"], "text": "Bedside manner is a little lacking, I think."}
 {"sources": ["monsters"], "text": "Beefy."}
+{"sources": ["cache-items"], "text": "Been through the fire and the flames."}
 {"sources": ["cache-items"], "text": "Beer barrel"}
 {"sources": ["monsters"], "text": "Being excessively polite by knocking heads with his staff."}
 {"sources": ["monsters"], "text": "Being excessively polite by shooting knees with his bow."}
@@ -5847,6 +5897,9 @@
 {"sources": ["cache-items", "items"], "text": "Bob can fix this for me."}
 {"sources": ["cache-items", "items"], "text": "Bob's shiny silver coated tea cup coated with a thin layer of flour."}
 {"sources": ["cache-items", "items"], "text": "Bob's shiny silver coated tea cup."}
+{"sources": ["cache-items"], "text": "Bolts chiselled from powerful crystals, tipped with diamond."}
+{"sources": ["cache-items"], "text": "Bolts chiselled from powerful crystals, tipped with onyx."}
+{"sources": ["cache-items"], "text": "Bolts chiselled from powerful crystals."}
 {"sources": ["cache-items", "items"], "text": "Bolts made from the antlers of a moonlight antelope."}
 {"sources": ["cache-items", "items"], "text": "Bolts made from the antlers of a sunlight antelope."}
 {"sources": ["cache-items", "items"], "text": "Bolts made from the spikes of a prickly kebbit."}
@@ -6375,6 +6428,7 @@
 {"sources": ["cache-items", "items"], "text": "Dusky magical boots."}
 {"sources": ["cache-items", "items"], "text": "Dusky magical gloves."}
 {"sources": ["cache-items", "items"], "text": "Dust from a crushed magical shard."}
+{"sources": ["cache-items"], "text": "Dust imbued with an evil yet Christmassy magic."}
 {"sources": ["cache-items"], "text": "Dyes"}
 {"sources": ["cache-items", "items"], "text": "Earned by only the most accomplished warriors of Prifddinas."}
 {"sources": ["cache-items", "items"], "text": "Earth impling in a jar."}
@@ -6432,6 +6486,8 @@
 {"sources": ["cache-items", "items"], "text": "Enchanted Ruby tipped Adamantite Crossbow Bolts."}
 {"sources": ["cache-items", "items"], "text": "Enchanted Sapphire tipped Mithril Crossbow Bolts."}
 {"sources": ["cache-items", "items"], "text": "Enchanted Wizards robes."}
+{"sources": ["cache-items"], "text": "Enchanted bolts chiselled from powerful crystals, tipped with diamond."}
+{"sources": ["cache-items"], "text": "Enchanted bolts chiselled from powerful crystals, tipped with onyx."}
 {"sources": ["cache-items", "items"], "text": "Endorsed by Robin Hood."}
 {"sources": ["cache-items", "items"], "text": "Engarde!"}
 {"sources": ["cache-items", "items"], "text": "Engraved within, it reads \"Ranked or not: We stand alone - together\"."}
@@ -6557,8 +6613,10 @@
 {"sources": ["cache-items", "items"], "text": "For all your flying needs."}
 {"sources": ["cache-items", "items"], "text": "For better flying vision."}
 {"sources": ["cache-items", "items"], "text": "For blocking magical signals."}
-{"sources": ["cache-items", "items"], "text": "For catching butterflies."}
-{"sources": ["cache-items", "items"], "text": "For catching butterflies..."}
+{"sources": ["items"], "text": "For catching butterflies."}
+{"sources": ["items"], "text": "For catching butterflies..."}
+{"sources": ["cache-items"], "text": "For catching insects."}
+{"sources": ["cache-items"], "text": "For catching insects...."}
 {"sources": ["cache-items", "items"], "text": "For cleaning and packing the cannon."}
 {"sources": ["cache-items", "items"], "text": "For drinking... if it were filled."}
 {"sources": ["cache-items", "items"], "text": "For feline training expertise."}
@@ -6587,6 +6645,7 @@
 {"sources": ["cache-items", "items"], "text": "For whom?"}
 {"sources": ["cache-items", "items"], "text": "For wrenching monkeys I'd guess."}
 {"sources": ["cache-items", "items"], "text": "For your first day in the big city."}
+{"sources": ["cache-items"], "text": "For your graceful and toasty feet."}
 {"sources": ["cache-items", "items"], "text": "For your graceful feet."}
 {"sources": ["cache-items"], "text": "Forest pet habitat"}
 {"sources": ["cache-items"], "text": "Forgotten Ocean"}
@@ -6646,6 +6705,7 @@
 {"sources": ["cache-items", "items"], "text": "Full of coal lumps for Anti-Santa."}
 {"sources": ["cache-items", "items"], "text": "Full of creamy, chocolately goodness."}
 {"sources": ["cache-items", "items"], "text": "Full of hot air."}
+{"sources": ["cache-items"], "text": "Full of the good stuff."}
 {"sources": ["cache-items", "items"], "text": "Full to the brim with loot... Where's that key gone?"}
 {"sources": ["cache-items"], "text": "Furnace"}
 {"sources": ["cache-items"], "text": "Gale catcher"}
@@ -6696,6 +6756,7 @@
 {"sources": ["cache-items", "items"], "text": "Glue made from tree sap and ground mud runes."}
 {"sources": ["cache-items"], "text": "Gnome bench"}
 {"sources": ["cache-items", "items"], "text": "Go forth, bold and proud."}
+{"sources": ["cache-items"], "text": "Goblins... Such curious creatures."}
 {"sources": ["cache-items", "items"], "text": "Godsword shards 1 and 2."}
 {"sources": ["cache-items", "items"], "text": "Godsword shards 1 and 3."}
 {"sources": ["cache-items", "items"], "text": "Godsword shards 2 and 3."}
@@ -6911,6 +6972,7 @@
 {"sources": ["monsters"], "text": "He's heartless."}
 {"sources": ["monsters"], "text": "He's keeping an eye out."}
 {"sources": ["monsters"], "text": "He's less heavy now."}
+{"sources": ["cache-items"], "text": "He's not a wizard."}
 {"sources": ["monsters"], "text": "He's not what you'd call attractive."}
 {"sources": ["monsters"], "text": "He's one big leg short!"}
 {"sources": ["monsters"], "text": "He's one huge leg short!"}
@@ -7274,6 +7336,7 @@
 {"sources": ["cache-items", "items"], "text": "If a shade had knees, this would keep them nice and warm."}
 {"sources": ["monsters"], "text": "If evil had a look, this would be it."}
 {"sources": ["cache-items", "items"], "text": "If found, return to a hard place."}
+{"sources": ["cache-items"], "text": "If he could read this he'd be very upset."}
 {"sources": ["monsters"], "text": "If he had a theme song, it'd probably go with everything."}
 {"sources": ["cache-items", "items"], "text": "If it looks like egg whites, and quacks like egg whites, its probably duck egg whites."}
 {"sources": ["cache-items", "items"], "text": "If it's good enough for crabs, it's good enough for me!"}
@@ -7281,6 +7344,7 @@
 {"sources": ["cache-items", "items"], "text": "If rocks could feel fear, they'd fear this while admiring its beauty."}
 {"sources": ["cache-items", "items"], "text": "If rocks could feel fear, they'd fear this."}
 {"sources": ["cache-items", "items"], "text": "If there's something sticky on the underside, don't ask who it was."}
+{"sources": ["cache-items"], "text": "If this is the point of the wasp, I can see why many people don't like them."}
 {"sources": ["cache-items", "items"], "text": "If used correctly, smoker canisters can pacify wild bees."}
 {"sources": ["cache-items", "items"], "text": "If we can move whole boats in bottles, moving just parts of boats should be easier, right?"}
 {"sources": ["cache-items", "items"], "text": "If you don't lick your lips, the tonic will for you."}
@@ -7753,6 +7817,7 @@
 {"sources": ["cache-items", "items"], "text": "It's so stabby, do do do-do-do doooo."}
 {"sources": ["cache-items", "items"], "text": "It's some kind of weird little parcel thing."}
 {"sources": ["cache-items", "items"], "text": "It's some kind of weird little parcel thing. On fire."}
+{"sources": ["cache-items"], "text": "It's spent years at sea."}
 {"sources": ["cache-items", "items"], "text": "It's spooky time."}
 {"sources": ["cache-items", "items"], "text": "It's still moving..."}
 {"sources": ["cache-items", "items"], "text": "It's still warm to the touch."}
@@ -7778,6 +7843,7 @@
 {"sources": ["cache-items"], "text": "Its a symbol."}
 {"sources": ["cache-items"], "text": "Its colourful feathers make excellent fly fishing lures."}
 {"sources": ["cache-items", "items"], "text": "Its creeping days are over!"}
+{"sources": ["cache-items"], "text": "Its favourite flavour is sting."}
 {"sources": ["monsters"], "text": "Its intricate patterns make it the most beautiful cat in all of Varlamore."}
 {"sources": ["cache-items"], "text": "Its long tail affords it great manoeuvrability."}
 {"sources": ["monsters"], "text": "Its only purpose is to protect and repair."}
@@ -7957,6 +8023,7 @@
 {"sources": ["cache-items", "items"], "text": "Linked tuxedo cuffs with a dark trim."}
 {"sources": ["cache-items", "items"], "text": "Linked tuxedo cuffs with a gold trim."}
 {"sources": ["cache-items", "items"], "text": "Little ornament in the shape of a scarab."}
+{"sources": ["cache-items"], "text": "Lives and dies by the sword."}
 {"sources": ["monsters"], "text": "Lives off of surge potions."}
 {"sources": ["cache-items", "items"], "text": "Local dress."}
 {"sources": ["cache-items", "items"], "text": "Log cut from an arctic pine."}
@@ -7988,6 +8055,7 @@
 {"sources": ["monsters"], "text": "Looks kind of obsessive..."}
 {"sources": ["monsters"], "text": "Looks kind of shifty..."}
 {"sources": ["cache-items", "items"], "text": "Looks kind of useless."}
+{"sources": ["cache-items"], "text": "Looks large enough to hold exactly 28 sets of bones! Currently open."}
 {"sources": ["monsters"], "text": "Looks like a big ugly dog."}
 {"sources": ["cache-items", "items"], "text": "Looks like a bit of a nightmare."}
 {"sources": ["cache-items", "items"], "text": "Looks like a bunch of rust to me."}
@@ -8042,6 +8110,7 @@
 {"sources": ["monsters"], "text": "Looks scared to see me."}
 {"sources": ["cache-items", "items"], "text": "Looks smaller than it was."}
 {"sources": ["cache-items", "items"], "text": "Looks spicy!"}
+{"sources": ["cache-items"], "text": "Looks sturdy enough to hold exactly 28 sets of bones!"}
 {"sources": ["cache-items", "items"], "text": "Looks sweet!"}
 {"sources": ["cache-items", "items"], "text": "Looks tasty."}
 {"sources": ["cache-items", "items"], "text": "Looks to be about one eighth of a medallion of some kind."}
@@ -8191,6 +8260,7 @@
 {"sources": ["cache-items", "items"], "text": "Makes my face itch."}
 {"sources": ["cache-items", "items"], "text": "Makes obsidian weapons even stronger and has a nice glow to boot!"}
 {"sources": ["cache-items", "items"], "text": "Makes obsidian weapons even stronger!"}
+{"sources": ["cache-items"], "text": "Makes sure no bees get in your eyes!"}
 {"sources": ["cache-items", "items"], "text": "Makes sure no bees get in your eyes!!"}
 {"sources": ["cache-items", "items"], "text": "Makes the wearer pretty intimidating."}
 {"sources": ["cache-items", "items"], "text": "Makes using the Abyss just slightly safer."}
@@ -8315,6 +8385,8 @@
 {"sources": ["cache-items", "items"], "text": "More menacing when attached to the owner."}
 {"sources": ["cache-items", "items"], "text": "More menacing when attached to the owner. Emanates a dark energy."}
 {"sources": ["cache-items", "items"], "text": "More powerful than a normal bow, useful against large game birds."}
+{"sources": ["cache-items"], "text": "More waves than words."}
+{"sources": ["cache-items"], "text": "Most intelligent ork."}
 {"sources": ["cache-items", "items"], "text": "Most of the pages are stained with blood and have become illegible."}
 {"sources": ["monsters"], "text": "Mostly 'armless."}
 {"sources": ["cache-items"], "text": "Mounted Bass"}
@@ -8546,6 +8618,7 @@
 {"sources": ["cache-items"], "text": "Oak wardrobe (costume room)"}
 {"sources": ["cache-items"], "text": "Oak workbench"}
 {"sources": ["cache-items"], "text": "Obelisk"}
+{"sources": ["cache-items"], "text": "Observations on some sort of condition."}
 {"sources": ["cache-items"], "text": "Obsidian decorative bench"}
 {"sources": ["cache-items"], "text": "Obsidian fence"}
 {"sources": ["cache-items", "items"], "text": "Occasionally prevents slayer kill count being decremented."}
@@ -8569,6 +8642,11 @@
 {"sources": ["cache-items"], "text": "On the lookout for some sheep to herd."}
 {"sources": ["cache-items", "items"], "text": "On the subject of lava dippers."}
 {"sources": ["cache-items", "items"], "text": "Once stored by somebody in Yama's vaults, but now forgotten."}
+{"sources": ["cache-items"], "text": "Once used to honour the archivists, now awarded to those who defend their work. The engraving reads \"Antisqüien\"."}
+{"sources": ["cache-items"], "text": "Once used to honour the archivists, now awarded to those who defend their work. The engraving reads \"Prospector\"."}
+{"sources": ["cache-items"], "text": "Once used to honour the archivists, now awarded to those who defend their work. The engraving reads \"Reliquist\"."}
+{"sources": ["cache-items"], "text": "Once used to honour the archivists, now awarded to those who defend their work. The engraving reads \"Salvager\"."}
+{"sources": ["cache-items"], "text": "Once used to honour the archivists, now awarded to those who defend their work. The engraving reads \"Scrivener\"."}
 {"sources": ["cache-items", "items"], "text": "Once used to redirect large amounts of dark energy."}
 {"sources": ["cache-items", "items"], "text": "Once, this was good for holding and hitting things!"}
 {"sources": ["cache-items", "items"], "text": "One dose of fishy Agility potion."}
@@ -8600,6 +8678,7 @@
 {"sources": ["cache-items", "items"], "text": "One dose of fishy super antipoison potion."}
 {"sources": ["cache-items", "items"], "text": "One dose of fishy super energy potion."}
 {"sources": ["cache-items", "items"], "text": "One dose of fishy super restore potion."}
+{"sources": ["cache-items"], "text": "One fancy bottle away from being a high cost diet smoothie."}
 {"sources": ["cache-items", "items"], "text": "One for all!"}
 {"sources": ["monsters"], "text": "One ghost to rule them all."}
 {"sources": ["cache-items"], "text": "One has been poured out for (sailing with) the boys."}
@@ -8642,6 +8721,7 @@
 {"sources": ["cache-items", "items"], "text": "One sheet of mummy wrap."}
 {"sources": ["cache-items", "items"], "text": "One skull staple."}
 {"sources": ["cache-items", "items"], "text": "Only Kovac knows what's gone into this."}
+{"sources": ["cache-items"], "text": "Only for consumption by pre-blessed brassican plants. Do not mix with fish eggs."}
 {"sources": ["cache-items", "items"], "text": "Only possible because of Brother Jered's hard work."}
 {"sources": ["cache-items", "items"], "text": "Only the most delicious nets can catch sprites."}
 {"sources": ["cache-items", "items", "monsters"], "text": "Only the true lord & king of the lands can lift his burden."}
@@ -8756,6 +8836,7 @@
 {"sources": ["cache-items", "items"], "text": "Perfect for stuffing snakes."}
 {"sources": ["cache-items", "items"], "text": "Perfect for when you have no one to share your achievements with."}
 {"sources": ["cache-items", "items"], "text": "Perfect, it just needs flambeing."}
+{"sources": ["cache-items"], "text": "Perfectly engineered to cause sadness and pain."}
 {"sources": ["cache-items"], "text": "Perfectly shaped for showcasing various gourds."}
 {"sources": ["cache-items", "items"], "text": "Perfectly shaped for showcasing various gourds. You can use this in the garden of your house."}
 {"sources": ["cache-items", "items"], "text": "Perhaps I should read it and see what Glough is up to!"}
@@ -8783,6 +8864,7 @@
 {"sources": ["cache-items", "items"], "text": "Plant this in a herb patch to grow Goutweed."}
 {"sources": ["cache-items", "items"], "text": "Plant this in a plantpot of soil to grow a sapling."}
 {"sources": ["cache-items", "items"], "text": "Plant this in an anima farming patch."}
+{"sources": ["cache-items"], "text": "Planting this will return you to the Farming Guild."}
 {"sources": ["cache-items", "items"], "text": "Platelegs adorned with the crest of Morytania."}
 {"sources": ["cache-items", "items"], "text": "Platelegs forged from infernal metal, then purified by an ancient rite."}
 {"sources": ["cache-items", "items"], "text": "Platelegs forged from infernal metal."}
@@ -8894,6 +8976,7 @@
 {"sources": ["cache-items", "items"], "text": "Quite the scrongly little chicken."}
 {"sources": ["cache-items", "items"], "text": "RIP."}
 {"sources": ["cache-items", "items"], "text": "Raccoons, like pandas but worse."}
+{"sources": ["cache-items"], "text": "Radiates comfort."}
 {"sources": ["cache-items"], "text": "Raging Echoes Portal"}
 {"sources": ["cache-items"], "text": "Raging Echoes Spirit tree"}
 {"sources": ["cache-items"], "text": "Raging Echoes Spirit tree & fairy ring"}
@@ -8916,6 +8999,7 @@
 {"sources": ["cache-items", "items"], "text": "Ready to be cut and sewn into armour."}
 {"sources": ["monsters"], "text": "Ready to defend Kourend."}
 {"sources": ["cache-items", "items"], "text": "Ready to infuse a Battlestaff with the power of Nature."}
+{"sources": ["cache-items"], "text": "Reality trembles with their mere presence."}
 {"sources": ["cache-items", "items"], "text": "Really hope she doesn't crawl into my mouth while I sleep."}
 {"sources": ["cache-items", "items"], "text": "Receive 5x the amount of reward points from most minigames and activities that reward points, such as Barbarian Assault, Tempoross, Mastering Mixology, Mage Training Arena and many more."}
 {"sources": ["cache-items", "items"], "text": "Receive Agility XP whilst running, roughly every 6 seconds. Bypass the Agility level requirement for any Agility shortcut. Other requirements for a shortcut will still be needed."}
@@ -9119,6 +9203,7 @@
 {"sources": ["cache-items", "items"], "text": "Scrawled words that can invoke the power of the gods."}
 {"sources": ["monsters"], "text": "Scream if you want to go faster."}
 {"sources": ["cache-items"], "text": "Scrying pool"}
+{"sources": ["cache-items"], "text": "Sealed shut."}
 {"sources": ["cache-items", "items"], "text": "Seared to perfection."}
 {"sources": ["cache-items", "items"], "text": "Seaweed of large size."}
 {"sources": ["cache-items", "items"], "text": "Secrets you may benefit from learning."}
@@ -9142,6 +9227,7 @@
 {"sources": ["cache-items", "items"], "text": "Shaped from rock that was sharpened by time."}
 {"sources": ["cache-items", "items"], "text": "Shards from an ecumenical key."}
 {"sources": ["cache-items", "items"], "text": "Shards of corrupted crystal, used to craft items within the Gauntlet."}
+{"sources": ["cache-items"], "text": "Shards of powerful crystal."}
 {"sources": ["cache-items", "items"], "text": "Shards of strange glowing ore."}
 {"sources": ["cache-items", "items"], "text": "Shards of the finest crystal, used to craft items within the Gauntlet."}
 {"sources": ["cache-items"], "text": "Sharks just can't get enough of these"}
@@ -9199,6 +9285,7 @@
 {"sources": ["cache-items", "items"], "text": "Silver crossbow bolts."}
 {"sources": ["cache-items", "items"], "text": "Silver, blood and crystal smelted in tormenting flames."}
 {"sources": ["cache-items"], "text": "Silverlight"}
+{"sources": ["cache-items"], "text": "Similar to the one worn by another pretend vampyre."}
 {"sources": ["cache-items"], "text": "Simple pet arena"}
 {"sources": ["cache-items", "items"], "text": "Simplicity is the best weapon."}
 {"sources": ["monsters"], "text": "Since when did newts have beaks?"}
@@ -9310,12 +9397,15 @@
 {"sources": ["cache-items", "items"], "text": "Some ceremonial gloves dedicated to an ancient god."}
 {"sources": ["cache-items", "items"], "text": "Some ceremonial robes dedicated to an ancient god."}
 {"sources": ["cache-items", "items"], "text": "Some cheese for the cookout."}
+{"sources": ["cache-items"], "text": "Some chocchip crunchies decorated with christmas icing."}
 {"sources": ["cache-items", "items"], "text": "Some cinnamon sticks."}
 {"sources": ["cache-items", "items"], "text": "Some combat supplies, neatly packaged for future use."}
+{"sources": ["cache-items"], "text": "Some cosy pyjama bottoms."}
 {"sources": ["cache-items", "items"], "text": "Some damp wooden sticks."}
 {"sources": ["cache-items", "items"], "text": "Some dark red powder that I obtained from Elena's chemical cabinet."}
 {"sources": ["cache-items", "items"], "text": "Some dry crackers."}
 {"sources": ["cache-items", "items"], "text": "Some dry wooden sticks."}
+{"sources": ["cache-items"], "text": "Some dry wooden sticks. They look sturdy."}
 {"sources": ["cache-items"], "text": "Some expensive mahogany drawer."}
 {"sources": ["cache-items"], "text": "Some expensive mahogany shelves."}
 {"sources": ["cache-items", "items"], "text": "Some festive nutcracker boots."}
@@ -9418,6 +9508,7 @@
 {"sources": ["cache-items", "items"], "text": "Some tasty blue berries."}
 {"sources": ["cache-items", "items"], "text": "Some tongs for use with brains."}
 {"sources": ["cache-items", "items"], "text": "Some tough leggings made from rock crab parts."}
+{"sources": ["cache-items"], "text": "Some treasure recovered from a fleet that sailed to Acheron."}
 {"sources": ["cache-items", "items"], "text": "Some uncooked dough."}
 {"sources": ["cache-items", "items"], "text": "Some unknown metal substance."}
 {"sources": ["cache-items", "items"], "text": "Some valuable bits and bobs from wealthy houses."}
@@ -9489,6 +9580,7 @@
 {"sources": ["cache-items", "items"], "text": "Stabilised metal from infernus, waiting to be shaped."}
 {"sources": ["cache-items"], "text": "Stained-glass chapel window"}
 {"sources": ["cache-items", "items"], "text": "Standard training arrows."}
+{"sources": ["cache-items"], "text": "Starch's final form."}
 {"sources": ["cache-items", "items"], "text": "Stark and full of vigour."}
 {"sources": ["monsters"], "text": "Stay away from smoke, kids."}
 {"sources": ["cache-items", "items"], "text": "Steamed cave pond loach."}
@@ -9717,7 +9809,7 @@
 {"sources": ["monsters"], "text": "The Abyss has not been kind to them."}
 {"sources": ["cache-items", "items"], "text": "The Angel of Death!"}
 {"sources": ["cache-items", "items"], "text": "The Ballad of Jareesh."}
-{"sources": ["cache-items", "items"], "text": "The Bonesack is a little old item that protects like leather."}
+{"sources": ["items"], "text": "The Bonesack is a little old item that protects like leather."}
 {"sources": ["cache-items", "items"], "text": "The Book of Haricanto."}
 {"sources": ["monsters"], "text": "The Burthorpe Castle cook."}
 {"sources": ["cache-items", "items"], "text": "The Dark Lord will rise again with his servant's aid, greater and more terrible than ever he was."}
@@ -9805,7 +9897,9 @@
 {"sources": ["cache-items", "items"], "text": "The bones of a deadly strykewyrm."}
 {"sources": ["cache-items", "items"], "text": "The bones of a ferocious Drake."}
 {"sources": ["cache-items", "items"], "text": "The bones of a hydra."}
+{"sources": ["cache-items"], "text": "The bonesack is a little old item that protects like leather."}
 {"sources": ["cache-items", "items"], "text": "The book is almost falling apart, you'll have to handle it quite carefully."}
+{"sources": ["cache-items"], "text": "The book is weighed down by all the knowledge it contains."}
 {"sources": ["cache-items", "items"], "text": "The book of Armadyl's Law, plucked from the shattered abyss."}
 {"sources": ["cache-items", "items"], "text": "The book of Armadyl's Law."}
 {"sources": ["cache-items", "items"], "text": "The book of Rats."}
@@ -9834,6 +9928,7 @@
 {"sources": ["monsters"], "text": "The brightest light casts the darkest shadow."}
 {"sources": ["cache-items", "items"], "text": "The burnt meat of a Jubbly bird."}
 {"sources": ["cache-items", "items"], "text": "The burnt remains of Iban."}
+{"sources": ["cache-items"], "text": "The buzzing is wasps in its belly."}
 {"sources": ["cache-items", "items"], "text": "The cane of a Raging Echoes relic hunter."}
 {"sources": ["cache-items", "items"], "text": "The cane of a Shattered relic hunter."}
 {"sources": ["cache-items", "items"], "text": "The cannon is built on this."}
@@ -9964,6 +10059,7 @@
 {"sources": ["cache-items", "items"], "text": "The finest sea salt."}
 {"sources": ["cache-items", "items"], "text": "The fingerprints of the murderer."}
 {"sources": ["cache-items", "items"], "text": "The first clue in Capt' Arnav's treasure hunt!"}
+{"sources": ["cache-items"], "text": "The first volume of the holy book of Brassica Prime."}
 {"sources": ["cache-items", "items"], "text": "The flag of The Bronze Fist."}
 {"sources": ["cache-items", "items"], "text": "The flag of The Cutthroat."}
 {"sources": ["cache-items", "items"], "text": "The flag of The Gilded Smile."}
@@ -10158,6 +10254,7 @@
 {"sources": ["cache-items", "items"], "text": "The most common of the tench."}
 {"sources": ["cache-items", "items"], "text": "The most delicious of pineapples."}
 {"sources": ["cache-items", "items"], "text": "The most efficient woodcutting utility out there."}
+{"sources": ["cache-items"], "text": "The most flavourful flavour leaves."}
 {"sources": ["monsters"], "text": "The most intimidating cat in all of Varlamore."}
 {"sources": ["monsters"], "text": "The most powerful cat in all of Varlamore."}
 {"sources": ["cache-items", "items"], "text": "The most resilient set of leg armour with a lot of protection from corrupted creatures."}
@@ -10191,7 +10288,7 @@
 {"sources": ["cache-items", "items"], "text": "The pendant belonging to Miazrqa."}
 {"sources": ["cache-items", "items"], "text": "The perfect boots for runecrafting."}
 {"sources": ["cache-items", "items"], "text": "The perfect hat for runecrafting."}
-{"sources": ["cache-items", "items"], "text": "The perfect hood for runecrafting."}
+{"sources": ["items"], "text": "The perfect hood for runecrafting."}
 {"sources": ["cache-items", "items"], "text": "The perfect robe bottoms for runecrafting."}
 {"sources": ["cache-items", "items"], "text": "The perfect robe top for runecrafting."}
 {"sources": ["cache-items", "items"], "text": "The platebody of a forgotten warrior, corrupted by the dark altar."}
@@ -10261,6 +10358,7 @@
 {"sources": ["cache-items", "items"], "text": "The scaly rough hide from a Green Dragon."}
 {"sources": ["cache-items", "items"], "text": "The scaly rough hide from a Red Dragon."}
 {"sources": ["cache-items", "items"], "text": "The sceptre of a Demonic Relic Hunter."}
+{"sources": ["cache-items"], "text": "The scrapings of congealed leftovers from what was probably a delicious meal."}
 {"sources": ["cache-items", "items"], "text": "The searing Kharid Desert."}
 {"sources": ["cache-items", "items"], "text": "The second clue in Capt' Arnav's treasure hunt!"}
 {"sources": ["cache-items", "items"], "text": "The seed of a great fallen ship owned by the Ithell Clan."}
@@ -10417,50 +10515,51 @@
 {"sources": ["cache-items", "items"], "text": "There is 1 onion in this sack."}
 {"sources": ["cache-items", "items"], "text": "There is 1 potato in this sack."}
 {"sources": ["cache-items", "items"], "text": "There is 1 scorpion inside."}
-{"sources": ["cache-items", "items"], "text": "There is a Dagannoth bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a baby blue dragon bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a basilisk bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a bat bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a bear bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a big frog bone in here."}
+{"sources": ["items"], "text": "There is a Dagannoth bone in here."}
+{"sources": ["items"], "text": "There is a baby blue dragon bone in here."}
+{"sources": ["items"], "text": "There is a basilisk bone in here."}
+{"sources": ["items"], "text": "There is a bat bone in here."}
+{"sources": ["items"], "text": "There is a bear bone in here."}
+{"sources": ["items"], "text": "There is a big frog bone in here."}
 {"sources": ["cache-items", "items"], "text": "There is a bronze key surrounded by plaster in this tin."}
-{"sources": ["cache-items", "items"], "text": "There is a cave goblin bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a desert lizard bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a fire giant bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a ghoul bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a giant bat bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a giant rat bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a goblin bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a jackal bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a jogre bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a mogre bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a monkey bone in here."}
+{"sources": ["items"], "text": "There is a cave goblin bone in here."}
+{"sources": ["items"], "text": "There is a desert lizard bone in here."}
+{"sources": ["items"], "text": "There is a fire giant bone in here."}
+{"sources": ["items"], "text": "There is a ghoul bone in here."}
+{"sources": ["items"], "text": "There is a giant bat bone in here."}
+{"sources": ["items"], "text": "There is a giant rat bone in here."}
+{"sources": ["items"], "text": "There is a goblin bone in here."}
+{"sources": ["items"], "text": "There is a jackal bone in here."}
+{"sources": ["items"], "text": "There is a jogre bone in here."}
+{"sources": ["cache-items"], "text": "There is a message carved into this cabbage. Luckily, the first bite is with the eye."}
+{"sources": ["items"], "text": "There is a mogre bone in here."}
+{"sources": ["items"], "text": "There is a monkey bone in here."}
 {"sources": ["cache-items", "items"], "text": "There is a picture of a centaur on the bottle with four peg legs."}
 {"sources": ["cache-items", "items"], "text": "There is a picture of an old woman on the bottle who looks to be older than time itself."}
-{"sources": ["cache-items", "items"], "text": "There is a rabbit bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a ram bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a rat bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a seagull bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a snake bone in here."}
+{"sources": ["items"], "text": "There is a rabbit bone in here."}
+{"sources": ["items"], "text": "There is a ram bone in here."}
+{"sources": ["items"], "text": "There is a rat bone in here."}
+{"sources": ["items"], "text": "There is a seagull bone in here."}
+{"sources": ["items"], "text": "There is a snake bone in here."}
 {"sources": ["cache-items", "items"], "text": "There is a strange concoction filling this tin."}
 {"sources": ["cache-items", "items"], "text": "There is a strange green marking on this stone."}
 {"sources": ["cache-items", "items"], "text": "There is a strange yellow marking on this stone."}
-{"sources": ["cache-items", "items"], "text": "There is a terrorbird bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a troll bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a unicorn bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a vulture bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a werewolf bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a wolf bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a zogre bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is a zombie bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is an experiment bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is an ice giant bone in here."}
+{"sources": ["items"], "text": "There is a terrorbird bone in here."}
+{"sources": ["items"], "text": "There is a troll bone in here."}
+{"sources": ["items"], "text": "There is a unicorn bone in here."}
+{"sources": ["items"], "text": "There is a vulture bone in here."}
+{"sources": ["items"], "text": "There is a werewolf bone in here."}
+{"sources": ["items"], "text": "There is a wolf bone in here."}
+{"sources": ["items"], "text": "There is a zogre bone in here."}
+{"sources": ["items"], "text": "There is a zombie bone in here."}
+{"sources": ["items"], "text": "There is an experiment bone in here."}
+{"sources": ["items"], "text": "There is an ice giant bone in here."}
 {"sources": ["cache-items", "items"], "text": "There is an impression of a key embedded in it."}
 {"sources": ["cache-items", "items"], "text": "There is an impression of a key, filled with copper ore."}
 {"sources": ["cache-items", "items"], "text": "There is an impression of a key, filled with tin and copper ore."}
 {"sources": ["cache-items", "items"], "text": "There is an impression of a key, filled with tin ore."}
-{"sources": ["cache-items", "items"], "text": "There is an ogre bone in here."}
-{"sources": ["cache-items", "items"], "text": "There is an undead cow bone in here."}
+{"sources": ["items"], "text": "There is an ogre bone in here."}
+{"sources": ["items"], "text": "There is an undead cow bone in here."}
 {"sources": ["cache-items", "items"], "text": "There is flour in this pot."}
 {"sources": ["cache-items", "items"], "text": "There seems to be bits missing..."}
 {"sources": ["cache-items", "items"], "text": "There's a black warlock butterfly in here."}
@@ -10496,12 +10595,14 @@
 {"sources": ["cache-items", "items"], "text": "These are smallish monkey bones. They smell extremely nauseating."}
 {"sources": ["cache-items", "items"], "text": "These are the base schematics of a dwarven multicannon"}
 {"sources": ["cache-items", "items"], "text": "These are very rare flowers with a pungent odour."}
+{"sources": ["cache-items"], "text": "These belong in a museum!"}
 {"sources": ["cache-items", "items"], "text": "These blackened Jogre bones have been somehow burnt."}
 {"sources": ["cache-items", "items"], "text": "These bone spikes are both very tough and very sharp."}
 {"sources": ["cache-items", "items"], "text": "These bones have been left out a little too long."}
 {"sources": ["cache-items", "items"], "text": "These boots were made for trolling."}
 {"sources": ["cache-items", "items"], "text": "These bronze-headed arrows are ablaze with fire."}
-{"sources": ["cache-items", "items"], "text": "These can be taken to Deadman Nigel in Lumbridge."}
+{"sources": ["items"], "text": "These can be taken to Deadman Nigel in Lumbridge."}
+{"sources": ["cache-items"], "text": "These can be taken to Deadman Nigel in Varrock."}
 {"sources": ["cache-items", "items"], "text": "These can be used to attract a Dryad."}
 {"sources": ["cache-items", "items"], "text": "These crunchies are just missing those little finishing touches."}
 {"sources": ["cache-items", "items"], "text": "These crunchies don't look very appetising."}
@@ -10531,6 +10632,7 @@
 {"sources": ["cache-items", "items"], "text": "These look pretty heavy."}
 {"sources": ["cache-items", "items"], "text": "These make no sense at all."}
 {"sources": ["cache-items", "items"], "text": "These mithril-headed arrows are ablaze with fire."}
+{"sources": ["cache-items"], "text": "These need a good polish."}
 {"sources": ["cache-items", "items"], "text": "These need to be germinated before they can be used."}
 {"sources": ["cache-items", "items"], "text": "These need to be scented before they can be used."}
 {"sources": ["cache-items", "items"], "text": "These notes are from a meeting of the Keldagrim Consortium."}
@@ -10619,11 +10721,13 @@
 {"sources": ["cache-items", "items"], "text": "This batta is just missing those little finishing touches."}
 {"sources": ["cache-items", "items"], "text": "This battleaxe is in the process of having sapphires fitted onto it."}
 {"sources": ["cache-items", "items"], "text": "This beer has an interesting bouquet that is completely imperceptible to humans."}
+{"sources": ["cache-items"], "text": "This belongs in a museum!"}
 {"sources": ["cache-items"], "text": "This bird can be easily identified by its hideously annoying song."}
 {"sources": ["cache-items", "items"], "text": "This blade needs some work before it will be useable."}
 {"sources": ["cache-items", "items"], "text": "This bond can be redeemed for membership."}
 {"sources": ["cache-items", "items"], "text": "This bond can be redeemed for membership. It can be made tradeable again through the membership bonds interface."}
-{"sources": ["cache-items", "items"], "text": "This bone belongs in a museum!"}
+{"sources": ["items"], "text": "This bone belongs in a museum!"}
+{"sources": ["cache-items"], "text": "This book contains many detailed and seemingly useless potions that use cabbage leaves as their base herb."}
 {"sources": ["cache-items", "items"], "text": "This book contains records of censuses that were carried out in Avarrocka and Varrock."}
 {"sources": ["cache-items", "items"], "text": "This book is stained and smells of swamp mire."}
 {"sources": ["cache-items", "items"], "text": "This book must be really old!"}
@@ -10753,6 +10857,7 @@
 {"sources": ["cache-items", "items"], "text": "This is refined, imbued, and ready to go."}
 {"sources": ["monsters"], "text": "This is the fate of those who cross the vampyres."}
 {"sources": ["cache-items", "items"], "text": "This is the largest fruit I've ever seen."}
+{"sources": ["cache-items"], "text": "This is the outfit of a killer!"}
 {"sources": ["cache-items", "items"], "text": "This is top secret comrade..."}
 {"sources": ["cache-items", "items"], "text": "This is used to hold snakes."}
 {"sources": ["monsters"], "text": "This is what fear looks like."}
@@ -11054,6 +11159,7 @@
 {"sources": ["monsters"], "text": "Those are some powerful claws."}
 {"sources": ["cache-items", "items"], "text": "Those studs should provide a bit more protection."}
 {"sources": ["cache-items", "items"], "text": "Those studs should provide a bit more protection. Nice trim too!"}
+{"sources": ["cache-items"], "text": "Though the compost emits a divine glow, it still smells pretty rotten."}
 {"sources": ["cache-items", "items"], "text": "Threaded."}
 {"sources": ["cache-items", "items"], "text": "Three legs on my dragon..."}
 {"sources": ["cache-items", "items"], "text": "Three sapphires have been crafted onto the hilt."}
@@ -11070,6 +11176,7 @@
 {"sources": ["cache-items"], "text": "Tip jar"}
 {"sources": ["cache-items", "items"], "text": "Tips and tricks to spycraft."}
 {"sources": ["cache-items", "items"], "text": "To Ali Morrisane of Al Kharid"}
+{"sources": ["cache-items"], "text": "To be applied to arctic pine stakes."}
 {"sources": ["cache-items", "items"], "text": "To be worn on the head."}
 {"sources": ["cache-items", "items"], "text": "To hold back the darkness."}
 {"sources": ["monsters"], "text": "To protect and serve the populace of Ardougne."}
@@ -11440,7 +11547,8 @@
 {"sources": ["cache-items", "items"], "text": "Well, at least they aren't trying mind-control."}
 {"sources": ["monsters"], "text": "Well, that's just terrifying."}
 {"sources": ["cache-items", "items"], "text": "Well, there isn't a warning label telling you not to consume the contents..."}
-{"sources": ["cache-items", "items"], "text": "Well, this pot is certainly full of vinegar and no mistake."}
+{"sources": ["items"], "text": "Well, this pot is certainly full of vinegar and no mistake."}
+{"sources": ["cache-items"], "text": "Well, this pot is certainly full of vinegar, make no mistake."}
 {"sources": ["cache-items", "items"], "text": "Well, this would certainly add some colour to a meal."}
 {"sources": ["cache-items", "items"], "text": "Well... it looks healthy."}
 {"sources": ["cache-items", "items"], "text": "Were they trying to escape just then?"}
@@ -11452,6 +11560,7 @@
 {"sources": ["monsters"], "text": "What big teeth you have."}
 {"sources": ["cache-items", "items"], "text": "What came first, the chicken or..."}
 {"sources": ["monsters"], "text": "What chucks up, didn't stay down."}
+{"sources": ["cache-items"], "text": "What could be more perfect than a cabbage? A perfect cabbage of course."}
 {"sources": ["monsters"], "text": "What could be worse than an angry, undead Fremennik?"}
 {"sources": ["monsters"], "text": "What could be worse than an angry, undead fremennik?"}
 {"sources": ["monsters"], "text": "What has Safalaan become..."}
@@ -11492,6 +11601,7 @@
 {"sources": ["monsters"], "text": "White and shaggy."}
 {"sources": ["cache-items", "items"], "text": "Who is Robert and why does he have his own port? We will never know."}
 {"sources": ["cache-items"], "text": "Who needs a watering can these days."}
+{"sources": ["cache-items"], "text": "Who needs friends when you can have minions."}
 {"sources": ["cache-items", "items"], "text": "Who pickpockets a drink? Do drinks have pockets? Did they wash their hands?"}
 {"sources": ["cache-items", "items"], "text": "Who said I'd never be royal?"}
 {"sources": ["monsters"], "text": "Who's a good kitty?"}
@@ -11673,6 +11783,7 @@
 {"sources": ["cache-items", "items"], "text": "Your melee accuracy is increased by +30 in stab, slash and crush. Additionally, upon a successful hit, you have a 30% chance for your next successful hit to deal +10 damage. There is a 10 second cooldown before this can reoccur. Does not work for special attacks."}
 {"sources": ["cache-items", "items"], "text": "Your money or your life!"}
 {"sources": ["cache-items", "items"], "text": "Your own personal abyssal horror."}
+{"sources": ["cache-items"], "text": "Your protector."}
 {"sources": ["cache-items", "items"], "text": "Your ranged accuracy is increased by +20, and you have a 50% chance to save ammunition when using ranged weapons, except when throwing chinchompas."}
 {"sources": ["cache-items", "items"], "text": "Your smelly reward for helping evict Anti-Santa from Death's house."}
 {"sources": ["cache-items", "items"], "text": "Yuck I don't like cabbage."}

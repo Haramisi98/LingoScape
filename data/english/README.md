@@ -36,7 +36,7 @@ existing uppercase NPC/object names may therefore coexist with mixed-case cache 
   Their earlier upstream origin has not been established. File hashes record the JSON inputs;
   `original_csv` metadata retains the removed CSV paths/checksums as historical provenance.
 - [wvanderp/osrs-db](https://github.com/wvanderp/osrs-db), revision
-  `c3d25660cf90b5ad56ae5e705a138f57a7dc7b24`: cache item/NPC/object definitions,
+  `2dd6e68b540c1bd42c832836a54605e009ecc025`: cache item/NPC/object definitions,
   actions, item examine text, quests, and skills. Its repository license is retained in
   [licenses/osrs-db.txt](licenses/osrs-db.txt).
 - [RSPSApp/osrsreboxed-db](https://github.com/RSPSApp/osrsreboxed-db), revision
@@ -59,7 +59,7 @@ python tools/collect_english.py
 python -m unittest discover -s tools -p "test_*.py"
 ```
 
-The first run downloads approximately 245 MB of raw JSON into the ignored
+The first run downloads approximately 200 MB of raw JSON into the ignored
 `build/collection-cache` directory. Later runs reuse it and check checksums against the manifest.
 To regenerate without network access:
 

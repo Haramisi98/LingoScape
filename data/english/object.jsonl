@@ -379,6 +379,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Ale Barrel"}
 {"sources": ["cache-objects", "object-names"], "text": "Alembic"}
 {"sources": ["cache-objects", "object-names"], "text": "Ali M's Market"}
+{"sources": ["cache-objects"], "text": "Alliance records"}
 {"sources": ["cache-objects", "object-names"], "text": "Allotment"}
 {"sources": ["cache-objects", "object-names"], "text": "Almost a Statue"}
 {"sources": ["cache-objects", "object-names"], "text": "Altar"}
@@ -406,6 +407,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Ancient Altar"}
 {"sources": ["cache-objects", "object-names"], "text": "Ancient Barrier"}
 {"sources": ["cache-objects", "object-names"], "text": "Ancient Books"}
+{"sources": ["cache-objects"], "text": "Ancient Censer"}
 {"sources": ["cache-objects", "object-names"], "text": "Ancient Doors"}
 {"sources": ["cache-objects", "object-names"], "text": "Ancient Equipment"}
 {"sources": ["cache-objects", "object-names"], "text": "Ancient Fire"}
@@ -466,6 +468,9 @@
 {"sources": ["cache-objects", "object-names"], "text": "Arceuus statue"}
 {"sources": ["cache-objects", "object-names"], "text": "Arch"}
 {"sources": ["cache-objects", "object-names"], "text": "Archery target"}
+{"sources": ["cache-objects"], "text": "Archive Door"}
+{"sources": ["cache-objects"], "text": "Archive Guardian"}
+{"sources": ["cache-objects"], "text": "Archive transporter"}
 {"sources": ["cache-objects", "object-names"], "text": "Archway"}
 {"sources": ["cache-objects", "object-names"], "text": "Arctic Pine Pyre"}
 {"sources": ["cache-objects", "object-names"], "text": "Arctic pine tree"}
@@ -483,6 +488,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Arm"}
 {"sources": ["cache-objects", "object-names"], "text": "Armadyl altar"}
 {"sources": ["cache-objects", "object-names"], "text": "Armadyl armour display case"}
+{"sources": ["cache-objects"], "text": "Armadylean Censer"}
 {"sources": ["cache-objects", "object-names"], "text": "Armed Forces Report"}
 {"sources": ["cache-objects", "object-names"], "text": "Armillary sphere"}
 {"sources": ["cache-objects", "object-names"], "text": "Armour"}
@@ -500,6 +506,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Arrows"}
 {"sources": ["cache-objects", "object-names"], "text": "Artefact"}
 {"sources": ["cache-objects", "object-names"], "text": "Artefacts"}
+{"sources": ["cache-objects"], "text": "Ascension rocks"}
 {"sources": ["cache-objects", "object-names"], "text": "Asgarnian Ale"}
 {"sources": ["cache-objects", "object-names"], "text": "Asgarnian Hops"}
 {"sources": ["cache-objects", "object-names"], "text": "Asgarnian ale"}
@@ -939,6 +946,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Bandage table"}
 {"sources": ["cache-objects", "object-names"], "text": "Bandos altar"}
 {"sources": ["cache-objects", "object-names"], "text": "Bandos armour display case"}
+{"sources": ["cache-objects"], "text": "Bandosian Censer"}
 {"sources": ["cache-objects"], "text": "Banjo"}
 {"sources": ["cache-objects", "object-names"], "text": "Bank"}
 {"sources": ["cache-objects", "object-names"], "text": "Bank Booth"}
@@ -1183,6 +1191,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Bone door"}
 {"sources": ["cache-objects", "object-names"], "text": "Bone grinder"}
 {"sources": ["cache-objects", "object-names"], "text": "Bone rack"}
+{"sources": ["cache-objects"], "text": "Bone stile"}
 {"sources": ["cache-objects", "object-names"], "text": "Bone support"}
 {"sources": ["cache-objects", "object-names"], "text": "Bones"}
 {"sources": ["cache-objects", "object-names"], "text": "Boney ladder"}
@@ -1193,6 +1202,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Book cabinet"}
 {"sources": ["cache-objects", "object-names"], "text": "Book of Earthen Might"}
 {"sources": ["cache-objects", "object-names"], "text": "Book of Eternal Flame"}
+{"sources": ["cache-objects"], "text": "Book of Life and Death"}
 {"sources": ["cache-objects", "object-names"], "text": "Book of Storms"}
 {"sources": ["cache-objects", "object-names"], "text": "Book table"}
 {"sources": ["cache-objects", "object-names"], "text": "Bookcase"}
@@ -1224,6 +1234,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Box"}
 {"sources": ["cache-objects", "object-names"], "text": "Box cart"}
 {"sources": ["cache-objects", "object-names"], "text": "Box of Health"}
+{"sources": ["cache-objects"], "text": "Box of Presents"}
 {"sources": ["cache-objects", "object-names"], "text": "Box of bones"}
 {"sources": ["cache-objects", "object-names"], "text": "Box of outfits"}
 {"sources": ["cache-objects", "object-names"], "text": "Box trap"}
@@ -1232,6 +1243,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Boxing ring"}
 {"sources": ["cache-objects", "object-names"], "text": "Brain matter"}
 {"sources": ["cache-objects", "object-names"], "text": "Branch"}
+{"sources": ["cache-objects"], "text": "Branches"}
 {"sources": ["cache-objects", "object-names"], "text": "Brazier"}
 {"sources": ["cache-objects", "object-names"], "text": "Breach"}
 {"sources": ["cache-objects", "object-names"], "text": "Brew Barrel"}
@@ -1945,6 +1957,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Certificate of healing"}
 {"sources": ["cache-objects", "object-names"], "text": "Chain"}
 {"sources": ["cache-objects", "object-names"], "text": "Chained door"}
+{"sources": ["cache-objects"], "text": "Chainlinks"}
 {"sources": ["cache-objects", "object-names"], "text": "Chains"}
 {"sources": ["cache-objects", "object-names"], "text": "Chair"}
 {"sources": ["cache-objects", "object-names"], "text": "Chair hotspot"}
@@ -2033,6 +2046,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Cleaning supplies"}
 {"sources": ["cache-objects", "object-names"], "text": "Cliff"}
 {"sources": ["cache-objects", "object-names"], "text": "Cliff edge"}
+{"sources": ["cache-objects"], "text": "Climbable Rocks"}
 {"sources": ["cache-objects", "object-names"], "text": "Climbing Net"}
 {"sources": ["cache-objects", "object-names"], "text": "Climbing Rope"}
 {"sources": ["cache-objects", "object-names"], "text": "Climbing net"}
@@ -2175,6 +2189,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Crack the Clue II Display"}
 {"sources": ["cache-objects", "object-names"], "text": "Cracked shells"}
 {"sources": ["cache-objects", "object-names"], "text": "Cracked wall"}
+{"sources": ["cache-objects"], "text": "Cracks"}
 {"sources": ["cache-objects", "object-names"], "text": "Cradle of Life"}
 {"sources": ["cache-objects", "object-names"], "text": "Craft stall"}
 {"sources": ["cache-objects", "object-names"], "text": "Crafting Stall"}
@@ -2186,6 +2201,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Crate"}
 {"sources": ["cache-objects", "object-names"], "text": "Crate of crowbars"}
 {"sources": ["cache-objects", "object-names"], "text": "Crate of hammers"}
+{"sources": ["cache-objects"], "text": "Crate of onions"}
 {"sources": ["cache-objects", "object-names"], "text": "Crate of potions"}
 {"sources": ["cache-objects", "object-names"], "text": "Crate of rune caskets"}
 {"sources": ["cache-objects", "object-names"], "text": "Crate of saws"}
@@ -2630,6 +2646,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Dead Elf"}
 {"sources": ["cache-objects", "object-names"], "text": "Dead Explorer"}
 {"sources": ["cache-objects", "object-names"], "text": "Dead Flax"}
+{"sources": ["cache-objects"], "text": "Dead Fremennik"}
 {"sources": ["cache-objects", "object-names"], "text": "Dead Goat"}
 {"sources": ["cache-objects", "object-names"], "text": "Dead Hammerstone Hops"}
 {"sources": ["cache-objects", "object-names"], "text": "Dead Hemp"}
@@ -2716,6 +2733,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Death rune pile"}
 {"sources": ["cache-objects", "object-names"], "text": "Death's Coffer"}
 {"sources": ["cache-objects", "object-names"], "text": "Death's Domain"}
+{"sources": ["cache-objects"], "text": "Death's Mirror"}
 {"sources": ["cache-objects", "object-names"], "text": "Death's domain"}
 {"sources": ["cache-objects", "object-names"], "text": "Debris"}
 {"sources": ["cache-objects", "object-names"], "text": "Debug Block"}
@@ -2729,6 +2747,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Decorated marble fireplace"}
 {"sources": ["cache-objects", "object-names"], "text": "Decorated wall"}
 {"sources": ["cache-objects", "object-names"], "text": "Decoration"}
+{"sources": ["cache-objects"], "text": "Decoration box"}
 {"sources": ["cache-objects", "object-names"], "text": "Decoration space"}
 {"sources": ["cache-objects", "object-names"], "text": "Decorative window"}
 {"sources": ["cache-objects", "object-names"], "text": "Defender item machine"}
@@ -3057,6 +3076,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Easter egg rock"}
 {"sources": ["cache-objects", "object-names"], "text": "Easter mine cart"}
 {"sources": ["cache-objects", "object-names"], "text": "Easter tree"}
+{"sources": ["cache-objects"], "text": "Echo of Ræun"}
 {"sources": ["cache-objects", "object-names"], "text": "Echoing flames"}
 {"sources": ["cache-objects", "object-names"], "text": "Eclipse Mural"}
 {"sources": ["cache-objects", "object-names"], "text": "Ectofuntus"}
@@ -3097,6 +3117,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Emir's Arena Display"}
 {"sources": ["cache-objects", "object-names"], "text": "Empty Display"}
 {"sources": ["cache-objects", "object-names"], "text": "Empty Nerve Ending"}
+{"sources": ["cache-objects"], "text": "Empty Record"}
 {"sources": ["cache-objects", "object-names"], "text": "Empty Sack"}
 {"sources": ["cache-objects", "object-names"], "text": "Empty Sarcophagus"}
 {"sources": ["cache-objects", "object-names"], "text": "Empty Stall"}
@@ -3139,6 +3160,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Entry"}
 {"sources": ["cache-objects", "object-names"], "text": "Entryway"}
 {"sources": ["cache-objects", "object-names"], "text": "Equipment"}
+{"sources": ["cache-objects"], "text": "Equipment crate"}
 {"sources": ["cache-objects", "object-names"], "text": "Equipment table"}
 {"sources": ["cache-objects", "object-names"], "text": "Escape rope"}
 {"sources": ["cache-objects", "object-names"], "text": "Essence orifice"}
@@ -3377,6 +3399,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Fallen Tree"}
 {"sources": ["cache-objects", "object-names"], "text": "Fallen Wall"}
 {"sources": ["cache-objects", "object-names"], "text": "Fallen guardian"}
+{"sources": ["cache-objects"], "text": "Fallen shelves"}
 {"sources": ["cache-objects", "object-names"], "text": "Fallen soldier"}
 {"sources": ["cache-objects", "object-names"], "text": "Fallen statue"}
 {"sources": ["cache-objects", "object-names"], "text": "Fallen tree"}
@@ -3540,13 +3563,17 @@
 {"sources": ["cache-objects", "object-names"], "text": "Four"}
 {"sources": ["cache-objects", "object-names"], "text": "Fox"}
 {"sources": ["cache-objects", "object-names"], "text": "Fractionalising still"}
+{"sources": ["cache-objects"], "text": "Fractured archive table"}
+{"sources": ["cache-objects"], "text": "Fragment"}
 {"sources": ["cache-objects", "object-names"], "text": "Fragment of Seren"}
 {"sources": ["cache-objects", "object-names"], "text": "Frame"}
 {"sources": ["cache-objects", "object-names"], "text": "Frank's barrel"}
 {"sources": ["cache-objects", "object-names"], "text": "Free-for-all portal"}
+{"sources": ["cache-objects"], "text": "Fremennik"}
 {"sources": ["cache-objects", "object-names"], "text": "Fremennik Boat"}
 {"sources": ["cache-objects", "object-names"], "text": "Fremennik boat"}
 {"sources": ["cache-objects", "object-names"], "text": "Fremennik shipwreck"}
+{"sources": ["cache-objects"], "text": "Fresnel casing"}
 {"sources": ["cache-objects", "object-names"], "text": "Frog"}
 {"sources": ["cache-objects", "object-names"], "text": "Frog spit"}
 {"sources": ["cache-objects", "object-names"], "text": "Front door"}
@@ -3781,6 +3808,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Gate"}
 {"sources": ["cache-objects", "object-names"], "text": "Gate of War"}
 {"sources": ["cache-objects", "object-names"], "text": "Gates"}
+{"sources": ["cache-objects"], "text": "Gatestone"}
 {"sources": ["cache-objects", "object-names"], "text": "Gateway"}
 {"sources": ["cache-objects", "object-names"], "text": "Gauntlet Portal"}
 {"sources": ["cache-objects", "object-names"], "text": "Gazebo"}
@@ -3798,6 +3826,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Gentle rapids"}
 {"sources": ["cache-objects", "object-names"], "text": "Geyser"}
 {"sources": ["cache-objects", "object-names"], "text": "Ghorrock Portal"}
+{"sources": ["cache-objects"], "text": "Ghostly markings"}
 {"sources": ["cache-objects", "object-names"], "text": "Giant Anvil"}
 {"sources": ["cache-objects", "object-names"], "text": "Giant Boulder"}
 {"sources": ["cache-objects", "object-names"], "text": "Giant Dwarf"}
@@ -3957,6 +3986,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Grotto tree"}
 {"sources": ["cache-objects", "object-names"], "text": "Group Ironman Display"}
 {"sources": ["cache-objects", "object-names"], "text": "Group storage"}
+{"sources": ["cache-objects"], "text": "Grouping Board"}
 {"sources": ["cache-objects", "object-names"], "text": "Grouping Obelisk"}
 {"sources": ["cache-objects", "object-names"], "text": "Growing vine"}
 {"sources": ["cache-objects", "object-names"], "text": "Growing wheat"}
@@ -4167,6 +4197,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Hazelmere statue"}
 {"sources": ["cache-objects", "object-names"], "text": "Head"}
 {"sources": ["cache-objects", "object-names"], "text": "Head trophy space"}
+{"sources": ["cache-objects"], "text": "Headless skeleton"}
 {"sources": ["cache-objects", "object-names"], "text": "Headless statue"}
 {"sources": ["cache-objects", "object-names"], "text": "Healer item machine"}
 {"sources": ["cache-objects", "object-names"], "text": "Healer spring"}
@@ -4228,6 +4259,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Horn"}
 {"sources": ["cache-objects", "object-names"], "text": "Horn of Death"}
 {"sources": ["cache-objects", "object-names"], "text": "Horn of glory"}
+{"sources": ["cache-objects"], "text": "Horned skull"}
 {"sources": ["cache-objects", "object-names"], "text": "Hosidius Rework Display"}
 {"sources": ["cache-objects", "object-names"], "text": "Hosidius statue"}
 {"sources": ["cache-objects", "object-names"], "text": "Hospital shelves"}
@@ -4356,6 +4388,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Ice spike"}
 {"sources": ["cache-objects", "object-names"], "text": "Ice steps"}
 {"sources": ["cache-objects", "object-names"], "text": "Ice storm"}
+{"sources": ["cache-objects"], "text": "Ice trail"}
 {"sources": ["cache-objects", "object-names"], "text": "Ice wall"}
 {"sources": ["cache-objects", "object-names"], "text": "Icicle"}
 {"sources": ["cache-objects", "object-names"], "text": "Icicles"}
@@ -4450,7 +4483,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Isafdar painting"}
 {"sources": ["cache-objects", "object-names"], "text": "Item Chest"}
 {"sources": ["cache-objects", "object-names"], "text": "Ithell Banner"}
-{"sources": ["cache-objects", "object-names"], "text": "Ivory table"}
+{"sources": ["object-names"], "text": "Ivory table"}
 {"sources": ["cache-objects", "object-names"], "text": "Ivy"}
 {"sources": ["local:dk/dk_object", "local:exampleFiles/example_object"], "text": "JACKOLANTERN"}
 {"sources": ["local:dk/dk_object", "local:exampleFiles/example_object"], "text": "JACKOLANTERNS"}
@@ -4929,6 +4962,11 @@
 {"sources": ["cache-objects", "object-names"], "text": "Little crack"}
 {"sources": ["cache-objects", "object-names"], "text": "Little helper"}
 {"sources": ["cache-objects", "object-names"], "text": "Little tent"}
+{"sources": ["cache-objects"], "text": "Living Record (tier 1)"}
+{"sources": ["cache-objects"], "text": "Living Record (tier 2)"}
+{"sources": ["cache-objects"], "text": "Living Record (tier 3)"}
+{"sources": ["cache-objects"], "text": "Living Record (tier 4)"}
+{"sources": ["cache-objects"], "text": "Living Record (tier 5)"}
 {"sources": ["cache-objects", "object-names"], "text": "Lizard dwelling"}
 {"sources": ["cache-objects", "object-names"], "text": "Lizard trap"}
 {"sources": ["cache-objects", "object-names"], "text": "Lizardman corpse"}
@@ -4965,6 +5003,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Loose panel"}
 {"sources": ["cache-objects", "object-names"], "text": "Loose rocks"}
 {"sources": ["cache-objects", "object-names"], "text": "Loot Chest"}
+{"sources": ["cache-objects"], "text": "Loot Wheelbarrow"}
 {"sources": ["cache-objects", "object-names"], "text": "Loot!"}
 {"sources": ["cache-objects", "object-names"], "text": "Lost supplies"}
 {"sources": ["cache-objects", "object-names"], "text": "Lovakengj statue"}
@@ -5353,6 +5392,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Mahogany trophy case"}
 {"sources": ["cache-objects", "object-names"], "text": "Mahogany wall decoration"}
 {"sources": ["cache-objects", "object-names"], "text": "Makeshift defences"}
+{"sources": ["cache-objects"], "text": "Makeshift entrance"}
 {"sources": ["cache-objects", "object-names"], "text": "Makeshift shrine"}
 {"sources": ["cache-objects", "object-names"], "text": "Making Friends with My Arm display"}
 {"sources": ["cache-objects", "object-names"], "text": "Man hidden"}
@@ -5396,6 +5436,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Marv (ghastly!)"}
 {"sources": ["cache-objects", "object-names"], "text": "Marv (sick)"}
 {"sources": ["cache-objects", "object-names"], "text": "Marv (very sick)"}
+{"sources": ["cache-objects"], "text": "Mask"}
 {"sources": ["cache-objects", "object-names"], "text": "Massive ribs"}
 {"sources": ["cache-objects", "object-names"], "text": "Massive storage unit"}
 {"sources": ["cache-objects", "object-names"], "text": "Mast"}
@@ -5443,6 +5484,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Mercenary shipwreck"}
 {"sources": ["cache-objects", "object-names"], "text": "Merchant shipwreck"}
 {"sources": ["cache-objects", "object-names"], "text": "Merfolk Skeleton"}
+{"sources": ["cache-objects"], "text": "Merit scroll"}
 {"sources": ["cache-objects", "object-names"], "text": "Mermaid's blessing"}
 {"sources": ["cache-objects", "object-names"], "text": "Mess"}
 {"sources": ["cache-objects", "object-names"], "text": "Metal"}
@@ -5685,6 +5727,7 @@
 {"sources": ["local:dk/dk_object", "local:exampleFiles/example_object"], "text": "NOXIOUS TENDRILS"}
 {"sources": ["cache-objects", "object-names"], "text": "Nails"}
 {"sources": ["cache-objects", "object-names"], "text": "Narrow gap"}
+{"sources": ["cache-objects"], "text": "Narrow ledge"}
 {"sources": ["cache-objects", "object-names"], "text": "Narrow wall"}
 {"sources": ["cache-objects", "object-names"], "text": "Nasturtium"}
 {"sources": ["cache-objects", "object-names"], "text": "Nature Axon Terminal"}
@@ -6300,6 +6343,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Pedestal"}
 {"sources": ["cache-objects", "object-names"], "text": "Pedestal space"}
 {"sources": ["cache-objects", "object-names"], "text": "Peephole"}
+{"sources": ["cache-objects"], "text": "Pelt"}
 {"sources": ["cache-objects", "object-names"], "text": "Pen Door"}
 {"sources": ["cache-objects", "object-names"], "text": "Penance Fighter statue"}
 {"sources": ["cache-objects", "object-names"], "text": "Penance Healer statue"}
@@ -6541,6 +6585,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Protest Banners"}
 {"sources": ["cache-objects", "object-names"], "text": "Protest Poster"}
 {"sources": ["cache-objects", "object-names"], "text": "Protruding rocks"}
+{"sources": ["cache-objects"], "text": "Prow"}
 {"sources": ["cache-objects", "object-names"], "text": "Pub Gate"}
 {"sources": ["cache-objects", "object-names"], "text": "Puddle"}
 {"sources": ["cache-objects", "object-names"], "text": "Pulsing Nerve Ending"}
@@ -6792,6 +6837,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Recessed block"}
 {"sources": ["cache-objects", "object-names"], "text": "Recessed blocks"}
 {"sources": ["cache-objects", "object-names"], "text": "Recesses"}
+{"sources": ["cache-objects"], "text": "Records room"}
 {"sources": ["cache-objects", "object-names"], "text": "Recruiting board"}
 {"sources": ["cache-objects", "object-names"], "text": "Red Banana Tree"}
 {"sources": ["cache-objects", "object-names"], "text": "Red Barrier"}
@@ -6862,6 +6908,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Rewards Chest"}
 {"sources": ["cache-objects", "object-names"], "text": "Rewards Niche"}
 {"sources": ["cache-objects", "object-names"], "text": "Rewards chest"}
+{"sources": ["cache-objects"], "text": "Ribs"}
 {"sources": ["cache-objects", "object-names"], "text": "Rickety door"}
 {"sources": ["cache-objects", "object-names"], "text": "Rift"}
 {"sources": ["cache-objects", "object-names"], "text": "Right side of a fireplace"}
@@ -6894,6 +6941,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Rockslide"}
 {"sources": ["cache-objects", "object-names"], "text": "Rockslide (private)"}
 {"sources": ["cache-objects", "object-names"], "text": "Rocky Ledge"}
+{"sources": ["cache-objects"], "text": "Rocky formation"}
 {"sources": ["cache-objects", "object-names"], "text": "Rocky handholds"}
 {"sources": ["cache-objects", "object-names"], "text": "Rocky ledge"}
 {"sources": ["cache-objects", "object-names"], "text": "Rocky outcrop"}
@@ -7553,6 +7601,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Sapphire Gate"}
 {"sources": ["cache-objects", "object-names"], "text": "Sarachnis display"}
 {"sources": ["cache-objects", "object-names"], "text": "Saradomin Brazier"}
+{"sources": ["cache-objects"], "text": "Saradomin Censer"}
 {"sources": ["cache-objects", "object-names"], "text": "Saradomin Portal"}
 {"sources": ["cache-objects", "object-names"], "text": "Saradomin Standard"}
 {"sources": ["cache-objects", "object-names"], "text": "Saradomin altar"}
@@ -7936,6 +7985,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Standing stone"}
 {"sources": ["cache-objects", "object-names"], "text": "Standing torch"}
 {"sources": ["cache-objects", "object-names"], "text": "Stangled Plant"}
+{"sources": ["cache-objects"], "text": "Star"}
 {"sources": ["cache-objects", "object-names"], "text": "Star chart"}
 {"sources": ["cache-objects", "object-names"], "text": "Start"}
 {"sources": ["cache-objects", "object-names"], "text": "Statue"}
@@ -8067,6 +8117,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Strange banana tree"}
 {"sources": ["cache-objects", "object-names"], "text": "Strange blocks"}
 {"sources": ["cache-objects", "object-names"], "text": "Strange box"}
+{"sources": ["cache-objects"], "text": "Strange door"}
 {"sources": ["cache-objects", "object-names"], "text": "Strange floor"}
 {"sources": ["cache-objects", "object-names"], "text": "Strange grid"}
 {"sources": ["cache-objects", "object-names"], "text": "Strange hole"}
@@ -8086,6 +8137,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Strangled Plant"}
 {"sources": ["cache-objects", "object-names"], "text": "Strangled Tent"}
 {"sources": ["cache-objects", "object-names"], "text": "Strangled Tree"}
+{"sources": ["cache-objects"], "text": "Strategy board"}
 {"sources": ["cache-objects", "object-names"], "text": "Strategy table"}
 {"sources": ["cache-objects", "object-names"], "text": "Strawberry"}
 {"sources": ["cache-objects", "object-names"], "text": "Strawberry plant"}
@@ -8134,6 +8186,7 @@
 {"sources": ["cache-objects", "object-names"], "text": "Super ranging potion"}
 {"sources": ["cache-objects", "object-names"], "text": "Supermajority marker"}
 {"sources": ["cache-objects", "object-names"], "text": "Supplies"}
+{"sources": ["cache-objects"], "text": "Supplies Wheelbarrow"}
 {"sources": ["cache-objects", "object-names"], "text": "Supply chest"}
 {"sources": ["cache-objects", "object-names"], "text": "Supply crates"}
 {"sources": ["cache-objects", "object-names"], "text": "Supply station"}
@@ -8474,8 +8527,10 @@
 {"sources": ["cache-objects", "object-names"], "text": "Termite mound"}
 {"sources": ["cache-objects", "object-names"], "text": "Terror Snail"}
 {"sources": ["cache-objects", "object-names"], "text": "Thana"}
+{"sources": ["cache-objects"], "text": "The Blade"}
 {"sources": ["cache-objects", "object-names"], "text": "The Cloister Bell"}
 {"sources": ["cache-objects", "object-names"], "text": "The Font of Consumption"}
+{"sources": ["cache-objects"], "text": "The Fractured Archive"}
 {"sources": ["cache-objects", "object-names"], "text": "The Gauntlet"}
 {"sources": ["cache-objects", "object-names"], "text": "The Great Expedition"}
 {"sources": ["cache-objects", "object-names"], "text": "The Grotesque Guardians' display"}
@@ -8760,8 +8815,8 @@
 {"sources": ["cache-objects", "object-names"], "text": "Vegetable Stall"}
 {"sources": ["cache-objects", "object-names"], "text": "Vegetable stall"}
 {"sources": ["cache-objects", "object-names"], "text": "Velvet chair"}
-{"sources": ["cache-objects", "object-names"], "text": "Velvet round chair"}
-{"sources": ["cache-objects", "object-names"], "text": "Velvet stool"}
+{"sources": ["object-names"], "text": "Velvet round chair"}
+{"sources": ["object-names"], "text": "Velvet stool"}
 {"sources": ["cache-objects", "object-names"], "text": "Venator corpse"}
 {"sources": ["cache-objects", "object-names"], "text": "Venom pool"}
 {"sources": ["cache-objects", "object-names"], "text": "Vent"}
